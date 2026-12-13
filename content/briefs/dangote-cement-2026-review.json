@@ -1,0 +1,39 @@
+{
+  "id": "dangote-cement-2026-review",
+  "title": "Dangote expands its West African export routes",
+  "summary": "Nigerian cement and clinker exports grew as Dangote supplied coastal markets.",
+  "date": "2026-10-27",
+  "country": "Nigeria",
+  "topic": "Trade",
+  "companies": [
+    "dangote-cement"
+  ],
+  "fact": "For the nine months to September 2026, Dangote reported a 41.8% increase in Nigerian cement and clinker exports to 1.5m tonnes. Clinker cargoes went to Ghana, Cameroon and Côte d’Ivoire.",
+  "analysis": "Export volumes connect Nigerian production to demand and transport conditions in several markets. Higher volumes can support plant utilisation, while shipping costs can affect the margin on each tonne.",
+  "uncertainty": "The release does not isolate profit by shipping route, so volume growth alone cannot show which destination made the largest earnings contribution.",
+  "watch": "Track export tonnage alongside energy costs, segment margins and any freight disclosures.",
+  "source": {
+    "title": "Dangote Cement nine-month results statement, p. 1",
+    "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+    "date": "2026-10-27"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-10-27",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "operations"
+  ],
+  "paths": [
+    {
+      "company": "dangote-cement",
+      "channel": "Fuel, power and export logistics",
+      "mechanism": "Export volumes connect Nigerian production to demand and transport conditions in several markets. Higher volumes can support plant utilisation, while shipping costs can affect the margin on each tonne.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Dangote Cement nine-month results statement, p. 1",
+        "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+        "date": "2026-10-27"
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "safaricom",
+    "name": "Safaricom",
+    "ticker": "SCOM",
+    "country": "Kenya",
+    "sector": "Telecommunications",
+    "profile": "Kenyan mobile network and M-PESA provider with a separately reported Ethiopian business.",
+    "risks": [
+      {
+        "title": "Currency translation and Ethiopian losses",
+        "evidence": "The Ethiopian business recorded a loss in both currencies. Changing exchange rates affect the size of that loss in Safaricom’s shilling accounts.",
+        "watch": "Compare the next Ethiopian operating result in birr and in shillings, together with finance costs.",
+        "source": {
+          "title": "Safaricom HY27 results booklet, pp. 19 and 36 (issuer document, Mwango Capital copy)",
+          "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=36",
+          "date": "2026-11-05"
+        }
+      }
+    ],
+    "source": {
+      "title": "Safaricom HY27 results booklet, pp. 19 and 36 (issuer document, Mwango Capital copy)",
+      "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=36",
+      "date": "2026-11-05"
+    },
+    "exchange": "Nairobi",
+    "currency": "KES"
+  },
+  {
+    "id": "mtn-ghana",
+    "name": "MTN Ghana",
+    "ticker": "MTNGH",
+    "country": "Ghana",
+    "sector": "Telecommunications",
+    "profile": "Scancom provides mobile services in Ghana. Its performance report also presents combined figures with the mobile-money business.",
+    "risks": [
+      {
+        "title": "Network investment and cash commitments",
+        "evidence": "The report lists GHS3.2bn of total capital expenditure versus GHS2.6bn excluding leases. Using only the latter understates the broader investment measure.",
+        "watch": "Check lease-inclusive capital expenditure and the full cash flow statement at the next release.",
+        "source": {
+          "title": "MTN Ghana nine-month performance report, pp. 4–6, board approval 28 Oct",
+          "url": "https://mtn.com.gh/wp-content/uploads/2026/10/Scancom-PLC-MTN-Ghana-9M-2026-Results.pdf#page=4",
+          "date": "2026-10-28"
+        }
+      }
+    ],
+    "source": {
+      "title": "MTN Ghana nine-month performance report, pp. 4–6, board approval 28 Oct",
+      "url": "https://mtn.com.gh/wp-content/uploads/2026/10/Scancom-PLC-MTN-Ghana-9M-2026-Results.pdf#page=4",
+      "date": "2026-10-28"
+    },
+    "exchange": "GSE",
+    "currency": "GHS"
+  },
+  {
+    "id": "maroc-telecom",
+    "name": "Maroc Telecom",
+    "ticker": "IAM",
+    "country": "Morocco",
+    "sector": "Telecommunications",
+    "profile": "Moroccan telecom group with domestic operations and a network of Moov Africa subsidiaries.",
+    "risks": [
+      {
+        "title": "Earnings comparability",
+        "evidence": "The prior-year settlement materially changes the direction of the year-on-year net income comparison.",
+        "watch": "Check whether the next accounts reconcile reported earnings with any further exceptional items.",
+        "source": {
+          "title": "Maroc Telecom consolidated results at 30 September 2026, p. 2",
+          "url": "https://www.iam.ma/documents/66341/0/Maroc%2BTelecom_PR-Q3%2B2026%2Bresults%2B%281%29.pdf/39d013d2-27c3-9d25-ea5e-5462f395d3d1?t=1792736440053#page=2",
+          "date": "2026-10-23"
+        }
+      }
+    ],
+    "source": {
+      "title": "Maroc Telecom consolidated results at 30 September 2026, p. 2",
+      "url": "https://www.iam.ma/documents/66341/0/Maroc%2BTelecom_PR-Q3%2B2026%2Bresults%2B%281%29.pdf/39d013d2-27c3-9d25-ea5e-5462f395d3d1?t=1792736440053#page=2",
+      "date": "2026-10-23"
+    },
+    "exchange": "Casablanca",
+    "currency": "MAD"
+  },
+  {
+    "id": "dangote-cement",
+    "name": "Dangote Cement",
+    "ticker": "DANGCEM",
+    "country": "Nigeria",
+    "sector": "Construction materials",
+    "profile": "Nigerian cement and clinker producer serving domestic and regional construction markets.",
+    "risks": [
+      {
+        "title": "Export logistics and energy input costs",
+        "evidence": "The group shipped clinker from Nigeria to three coastal markets and reported fuel and power cost growth of 2.0% in the nine-month period.",
+        "watch": "Track export tonnage alongside energy costs, segment margins and any freight disclosures.",
+        "source": {
+          "title": "Dangote Cement nine-month results statement, p. 1",
+          "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+          "date": "2026-10-27"
+        }
+      }
+    ],
+    "source": {
+      "title": "Dangote Cement nine-month results statement, p. 1",
+      "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+      "date": "2026-10-27"
+    },
+    "exchange": "NGX",
+    "currency": "NGN"
+  },
+  {
+    "id": "shoprite",
+    "name": "Shoprite Holdings",
+    "ticker": "SHP",
+    "country": "South Africa",
+    "sector": "Food retail",
+    "profile": "Food retailer whose South African supermarket brands include Shoprite, Usave and Checkers.",
+    "risks": [
+      {
+        "title": "Geographic concentration",
+        "evidence": "South African supermarkets represented 84.5% of group sales in the latest annual results covered here. A downturn in domestic demand could therefore have an outsized effect.",
+        "watch": "Read gross margin and like-for-like sales alongside the retailer’s own price measure.",
+        "source": {
+          "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+          "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+          "date": "2026-09-01"
+        }
+      }
+    ],
+    "source": {
+      "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+      "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+      "date": "2026-09-01"
+    },
+    "exchange": "JSE",
+    "currency": "ZAR"
+  },
+  {
+    "id": "mtn-nigeria",
+    "name": "MTN Nigeria",
+    "ticker": "MTNN",
+    "country": "Nigeria",
+    "sector": "Telecommunications",
+    "profile": "Nigerian network operator whose retail telecommunications tariffs are subject to regulatory approval.",
+    "risks": [
+      {
+        "title": "Tariff implementation and customer response",
+        "evidence": "The NCC approved case-by-case adjustments up to 50%. A regulated ceiling does not establish how much users actually paid.",
+        "watch": "Compare the realised price, traffic and operating cost disclosures for the same reporting period.",
+        "source": {
+          "title": "Nigerian Communications Commission • tariff decision",
+          "url": "https://old.ncc.gov.ng/media-centre/news-headlines/1479-press-statement-ncc-approves-request-for-tariff-adjustments-by-operators",
+          "date": "2025-01-20"
+        }
+      }
+    ],
+    "source": {
+      "title": "MTN Nigeria • notice to Nigerian Exchange",
+      "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/NOTIFICATION_NCC_APPROVES_TARIFF_ADJUSTMENT_.pdf#page=1",
+      "date": "2025-01-21"
+    },
+    "exchange": "NGX",
+    "currency": "NGN"
+  },
+  {
+    "id": "zenith-bank",
+    "name": "Zenith Bank",
+    "ticker": "ZENITHBANK",
+    "country": "Nigeria",
+    "sector": "Banking",
+    "profile": "Nigerian commercial bank with international authorisation. Its 2024 offer prospectus identifies the applicable capital threshold and use of proceeds.",
+    "risks": [
+      {
+        "title": "New-share issuance and per-share earnings",
+        "evidence": "The bank chose a public share offer to help satisfy a higher minimum capital requirement. Issuing shares increases the denominator used in per-share measures.",
+        "watch": "Compare the share count, weighted-average shares, earnings and return on equity after allotment.",
+        "source": {
+          "title": "Zenith Bank • public offer prospectus, purpose and use of proceeds",
+          "url": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=90",
+          "date": "2024-07-29"
+        }
+      }
+    ],
+    "source": {
+      "title": "Zenith Bank • public offer prospectus, purpose and use of proceeds",
+      "url": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=90",
+      "date": "2024-07-29"
+    },
+    "exchange": "NGX",
+    "currency": "NGN"
+  },
+  {
+    "id": "access-holdings",
+    "name": "Access Holdings Plc",
+    "ticker": "ACCESSCORP",
+    "exchange": "NGX",
+    "country": "Nigeria",
+    "currency": "NGN",
+    "sector": "Financial services",
+    "aliases": [
+      "Access Bank",
+      "Access Bank Nigeria",
+      "Access Bank Plc",
+      "The Access Corporation"
+    ],
+    "profile": "Access Holdings is the Nigerian listed parent of Access Bank Plc. The group operates in banking, consumer lending, payments, insurance brokerage and pensions.",
+    "source": {
+      "title": "Access Holdings interim financial statements · six months to 30 June 2026, notes 1 and 27",
+      "url": "https://theaccesscorporation.com/wp-content/uploads/2026/11/Access-Holdings-PLC-HY-2026-Financial-Statement.pdf#page=54"
+    },
+    "risks": []
+  }
+]

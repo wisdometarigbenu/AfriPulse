@@ -1,0 +1,47 @@
+{
+  "id": "ethiopia-mpesa-licence-revenue",
+  "title": "Ethiopia’s mobile-money licence reaches Safaricom’s earnings report",
+  "summary": "A national mobile-money licence opened a new line of business for the Kenyan-listed group. Its Ethiopian revenue remains small in absolute terms.",
+  "date": "2026-11-05",
+  "eventDate": "2023-05-10",
+  "country": "Ethiopia",
+  "topic": "Digital payments",
+  "companies": [
+    "safaricom"
+  ],
+  "fact": "The National Bank of Ethiopia lists Safaricom Ethiopia’s M-PESA licence dated 10 May 2023. In the six months to September 2026, Safaricom reported 15.7% year-on-year growth in Ethiopian M-PESA revenue, rounded to KSh0.01bn in the results highlights.",
+  "analysis": "The licence allowed the operator to earn fees from mobile payments. The reported revenue shows commercial activity, while the small base means a double-digit growth rate can represent a modest change in shillings.",
+  "uncertainty": "The licence and one revenue figure do not establish the cost of operating the wallet, the number of repeat customers, or a date for profitability.",
+  "watch": "Compare active wallets, revenue per transaction and operating costs in Ethiopia-specific disclosures.",
+  "source": {
+    "title": "National Bank of Ethiopia • payment instrument issuer register (licence date)",
+    "url": "https://nbe.gov.et/payment-instrument-issuers-system-operators/",
+    "date": "2023-05-10"
+  },
+  "extraSources": [
+    {
+      "title": "Safaricom • HY27 results booklet, Ethiopia highlights, p. 4 (issuer filing via Mwango Capital)",
+      "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=4",
+      "date": "2026-11-05"
+    }
+  ],
+  "published": "2026-12-07",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "digital",
+    "directive"
+  ],
+  "paths": [
+    {
+      "company": "safaricom",
+      "channel": "Payment licence and transaction fees",
+      "mechanism": "The licence allowed the operator to earn fees from mobile payments. The reported revenue shows commercial activity, while the small base means a double-digit growth rate can represent a modest change in shillings.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Safaricom • HY27 results booklet, Ethiopia highlights, p. 4 (issuer filing via Mwango Capital)",
+        "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=4",
+        "date": "2026-11-05"
+      }
+    }
+  ]
+}

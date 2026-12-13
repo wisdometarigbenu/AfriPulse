@@ -1,0 +1,442 @@
+{
+  "BSE:ACCESS": {
+    "path": "/logos/access-botswana.png",
+    "source": "https://botswana.accessbankplc.com/",
+    "asset": "https://botswana.accessbankplc.com/Content/images/access-logo-2.png"
+  },
+  "GSE:ACCESS": {
+    "path": "/logos/access-ghana.png",
+    "source": "https://gse.com.gh/wp-content/uploads/2025/04/PR-103-ACCESS-BANK-PLC-ANNUAL-REPORT-AND-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-20242-1-1.pdf#page=1",
+    "asset": "https://gse.com.gh/wp-content/uploads/2025/04/PR-103-ACCESS-BANK-PLC-ANNUAL-REPORT-AND-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-20242-1-1.pdf#page=1"
+  },
+  "GSE:MTNGH": {
+    "path": "/logos/mtn-ghana.png",
+    "source": "https://mtn.com.gh/",
+    "asset": "https://mtn.com.gh/wp-content/themes/mtn-vivid-wp/public/img/mtn-logo.svg"
+  },
+  "JSE:SHP": {
+    "path": "/logos/shoprite.png",
+    "source": "https://www.sharedata.co.za/data/000647/pdfs/SHOPRIT_ar_jun22.pdf#page=1",
+    "asset": "https://www.sharedata.co.za/data/000647/pdfs/SHOPRIT_ar_jun22.pdf#page=1"
+  },
+  "NGX:ACCESSCORP": {
+    "path": "/logos/access-holdings.png",
+    "source": "https://theaccesscorporation.com/investor-relations/",
+    "asset": "https://theaccesscorporation.com/wp-content/uploads/2021/08/access-holdco-logo.svg"
+  },
+  "NGX:DANGCEM": {
+    "path": "/logos/dangote-cement.png",
+    "source": "https://doclib.ngxgroup.com/Financial_NewsDocs/47379_DANGOTE_CEMENT_PLC-OUTCOME_OF_THE_17TH_AGM_CORPORATE_ACTIONS_JULY_2026.pdf#page=1",
+    "asset": "https://doclib.ngxgroup.com/Financial_NewsDocs/47379_DANGOTE_CEMENT_PLC-OUTCOME_OF_THE_17TH_AGM_CORPORATE_ACTIONS_JULY_2026.pdf#page=1"
+  },
+  "NGX:MTNN": {
+    "path": "/logos/mtn-nigeria.png",
+    "source": "https://www.mtn.ng/",
+    "asset": "https://www.mtn.ng/wp-content/themes/mtn-vivid-wp/public/img/mtn-logo.svg?x69703"
+  },
+  "NGX:ZENITHBANK": {
+    "path": "/logos/zenith-bank.png",
+    "source": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=1",
+    "asset": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=1"
+  },
+  "NSE:ABSA": {
+    "path": "/logos/nse-absa.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ABSA_Group_Limited_Logo.png"
+  },
+  "NSE:ALP": {
+    "path": "/logos/nse-alp.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ALP-logo.png"
+  },
+  "NSE:AMAC": {
+    "path": "/logos/nse-amac.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Amac-logo2.jpg"
+  },
+  "NSE:BAMB": {
+    "path": "/logos/nse-bamb.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Bamburi_Cement_Logo.png"
+  },
+  "NSE:BAT": {
+    "path": "/logos/nse-bat.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-bat-logo-min.png"
+  },
+  "NSE:BKG": {
+    "path": "/logos/nse-bkg.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-bok-logo-min.png"
+  },
+  "NSE:BOC": {
+    "path": "/logos/nse-boc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-boc-logo-min.png"
+  },
+  "NSE:BRIT": {
+    "path": "/logos/nse-brit.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-brit-logo-min.png"
+  },
+  "NSE:CABL": {
+    "path": "/logos/nse-cabl.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-cabl-logo-min.png"
+  },
+  "NSE:CARB": {
+    "path": "/logos/nse-carb.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-carb-logo-min.png"
+  },
+  "NSE:CGEN": {
+    "path": "/logos/nse-cgen.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-cg-logo-min.png"
+  },
+  "NSE:CIC": {
+    "path": "/logos/nse-cic.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-cic-logo-min.png"
+  },
+  "NSE:COOP": {
+    "path": "/logos/nse-coop.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-coop-logo-min.png"
+  },
+  "NSE:CRWN": {
+    "path": "/logos/nse-crwn.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-berg-logo-min.png"
+  },
+  "NSE:CTUM": {
+    "path": "/logos/nse-ctum.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ug-cent-logo.png"
+  },
+  "NSE:DCON": {
+    "path": "/logos/nse-dcon.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-dcon-logo-min.png"
+  },
+  "NSE:DNTE": {
+    "path": "/logos/nse-dnte.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Dangote-Petroleum-Refnery-logo.png"
+  },
+  "NSE:DTK": {
+    "path": "/logos/nse-dtk.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-dtk-logo-min.png"
+  },
+  "NSE:EABL": {
+    "path": "/logos/nse-eabl.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/logo-7.png"
+  },
+  "NSE:EQTY": {
+    "path": "/logos/nse-eqty.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Equity_Group_Logo.png"
+  },
+  "NSE:EVRD": {
+    "path": "/logos/nse-evrd.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-evrd-logo-min.png"
+  },
+  "NSE:FMLY": {
+    "path": "/logos/nse-fmly.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/family-bank-40-logo.jpg"
+  },
+  "NSE:FTGH": {
+    "path": "/logos/nse-ftgh.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-ftgh-logo-min.png"
+  },
+  "NSE:GLD": {
+    "path": "/logos/nse-gld.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/NG_LogoTM_General_Use_CMYK.jpg"
+  },
+  "NSE:HAFR": {
+    "path": "/logos/nse-hafr.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/home-afrika-logox2.png"
+  },
+  "NSE:HFCK": {
+    "path": "/logos/nse-hfck.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/download-3.png"
+  },
+  "NSE:IMH": {
+    "path": "/logos/nse-imh.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-im-logo-min.png"
+  },
+  "NSE:JUB": {
+    "path": "/logos/nse-jub.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-jub-logo-min.png"
+  },
+  "NSE:KAPC": {
+    "path": "/logos/nse-kapc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/kapchorua-tm-icon.png"
+  },
+  "NSE:KCB": {
+    "path": "/logos/nse-kcb.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/download-4.png"
+  },
+  "NSE:KEGN": {
+    "path": "/logos/nse-kegn.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-kegn-logo-min.png"
+  },
+  "NSE:KNRE": {
+    "path": "/logos/nse-knre.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-knre-logo-min.png"
+  },
+  "NSE:KPC": {
+    "path": "/logos/nse-kpc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/KENYA-PIPELINE-COMPANY-PLC-LOGO-JPEG.jpg-1-scaled.jpeg"
+  },
+  "NSE:KPLC": {
+    "path": "/logos/nse-kplc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/logo-6.png"
+  },
+  "NSE:KQ": {
+    "path": "/logos/nse-kq.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/download-5.png"
+  },
+  "NSE:KUKZ": {
+    "path": "/logos/nse-kukz.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/kakuzi-PLC-logo.jpg"
+  },
+  "NSE:KURV": {
+    "path": "/logos/nse-kurv.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-kurv-logo-min.png"
+  },
+  "NSE:LAPR": {
+    "path": "/logos/nse-lapr.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/cropped-Laptrust-Imara-IReit-Logo-2023-1.png"
+  },
+  "NSE:LBTY": {
+    "path": "/logos/nse-lbty.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-cfci-logo-min.png"
+  },
+  "NSE:LIMT": {
+    "path": "/logos/nse-limt.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/d6852a61-ke-limt-2018-ar-00.jpg"
+  },
+  "NSE:LKL": {
+    "path": "/logos/nse-lkl.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/longhorn-logo-1.png"
+  },
+  "NSE:MSC": {
+    "path": "/logos/nse-msc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/download-6.png"
+  },
+  "NSE:NBV": {
+    "path": "/logos/nse-nbv.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/NBV.jpg"
+  },
+  "NSE:NCBA": {
+    "path": "/logos/nse-ncba.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/NCBA_Group_Logo_2019-1.jpg"
+  },
+  "NSE:NMG": {
+    "path": "/logos/nse-nmg.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ug-nmg-logo.png"
+  },
+  "NSE:NSE": {
+    "path": "/logos/nse-nse.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Nairobi_Securities_Exchange_logo.png"
+  },
+  "NSE:OCH": {
+    "path": "/logos/nse-och.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-och-logo-min.png"
+  },
+  "NSE:QMRT": {
+    "path": "/logos/nse-qmrt.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/logo2.png"
+  },
+  "NSE:SASN": {
+    "path": "/logos/nse-sasn.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-sasn-logo-min.png"
+  },
+  "NSE:SBIC": {
+    "path": "/logos/nse-sbic.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-cfc-logo-min.png"
+  },
+  "NSE:SCAN": {
+    "path": "/logos/nse-scan.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-scan-logo-min.png"
+  },
+  "NSE:SCBK": {
+    "path": "/logos/nse-scbk.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/1200px-Standard_Chartered.svg_.png"
+  },
+  "NSE:SCOM": {
+    "path": "/logos/nse-scom.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-scom-logo-min.png"
+  },
+  "NSE:SGL": {
+    "path": "/logos/nse-sgl.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/logo-5.png"
+  },
+  "NSE:SKL.O0000": {
+    "path": "/logos/nse-skl.o0000.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Shri-Krishana-Overseas-logo.png"
+  },
+  "NSE:SLAM": {
+    "path": "/logos/nse-slam.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/sanlam-logo.png"
+  },
+  "NSE:SMER": {
+    "path": "/logos/nse-smer.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/download-1.jpg"
+  },
+  "NSE:SMWF.E0000": {
+    "path": "/logos/nse-smwf.e0000.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/Sstrix-MSCI-World-logo.png"
+  },
+  "NSE:TCL": {
+    "path": "/logos/nse-tcl.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-tcl-logo-min.png"
+  },
+  "NSE:TPSE": {
+    "path": "/logos/nse-tpse.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-tpse-logo-min.png"
+  },
+  "NSE:TRFC": {
+    "path": "/logos/nse-trfc.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/TRIFIC-PRIMARY-LOGO.png"
+  },
+  "NSE:UCHM": {
+    "path": "/logos/nse-uchm.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-uchm-logo-min.png"
+  },
+  "NSE:UMME": {
+    "path": "/logos/nse-umme.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-umme-logo-min.png"
+  },
+  "NSE:UNGA": {
+    "path": "/logos/nse-unga.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-unga-logo-min.png"
+  },
+  "NSE:WTK": {
+    "path": "/logos/nse-wtk.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-wtk-logo-min.png"
+  },
+  "NSE:XPRS": {
+    "path": "/logos/nse-xprs.png",
+    "source": "https://www.nse.co.ke/listed-companies/",
+    "asset": "https://www.nse.co.ke/wp-content/uploads/ke-xprs-logo-min.png"
+  },
+  "EGX:ACAP": {
+    "path": "/logos/acapital-holding.png",
+    "source": "https://acapitalholding.com/",
+    "asset": "https://acapitalholding.com/favicon.ico"
+  },
+  "ESX:ABAYB": {
+    "path": "/logos/abay-bank.png",
+    "source": "https://www.abaybanksc.com/",
+    "asset": "https://www.abaybanksc.com/wp-content/uploads/2024/03/abayBank_logo3-01.png"
+  },
+  "NGX:ABBEYBANK": {
+    "path": "/logos/abbey-bank-official.png",
+    "source": "https://abbeybank.com/",
+    "asset": "https://abbeybank.com/favicon.ico"
+  },
+  "SEM:name-abc motors": {
+    "path": "/logos/abc-motors.jpg",
+    "source": "https://abcmotors.mu/",
+    "asset": "https://abcmotors.mu/wp-content/uploads/2024/02/abc-logo.jpg"
+  },
+  "A2X:ABG": {
+    "path": "/logos/absa-botswana.png",
+    "source": "https://www.absa.africa/",
+    "asset": "https://www.absa.co.bw/content/dam/botswana/absa/logos/absa-logo-bg.png"
+  },
+  "JSE:ABG": {
+    "path": "/logos/absa-botswana.png",
+    "source": "https://www.absa.africa/",
+    "asset": "https://www.absa.co.bw/content/dam/botswana/absa/logos/absa-logo-bg.png"
+  },
+  "BSE:ABSA": {
+    "path": "/logos/absa-botswana.png",
+    "source": "https://www.absa.co.bw/personal/",
+    "asset": "https://www.absa.co.bw/content/dam/botswana/absa/logos/absa-logo-bg.png"
+  },
+  "NGX:ABCTRANS": {
+    "path": "/logos/abc-transport.png",
+    "source": "https://abctransport.com/",
+    "asset": "https://abctransport.com/logo.png"
+  },
+  "EGX:ABUK": {
+    "path": "/logos/abu-qir-fertilizers.webp",
+    "source": "https://abuqir.net/",
+    "asset": "https://abuqir.net/wp-content/uploads/2025/11/abuqir-fertlizers-english-logo.webp"
+  },
+  "JSE:APF": {
+    "path": "/logos/accelerate-property-fund.png",
+    "source": "https://acceleratepf.co.za/",
+    "asset": "https://acceleratepf.co.za/wp-content/uploads/2026/01/Accelerate-Property-Fund-Logo-scaled.png"
+  },
+  "EGX:ADIB": {
+    "path": "/logos/adib-egypt.png",
+    "source": "https://www.adib.eg/",
+    "asset": "https://adib.eg/media/1884298/adib-logoen-200x200.png"
+  },
+  "JSE:4SI": {
+    "path": "/logos/4sight-holdings.png",
+    "source": "https://4sight.cloud/",
+    "asset": "https://4sight.cloud/media/x3rlqkfc/4sight-4ai-cw.png"
+  },
+  "BVC:IAM": {
+    "path": "/logos/maroc-telecom.png",
+    "source": "https://www.iam.ma/",
+    "asset": "https://www.iam.ma/favicon.ico"
+  },
+  "NGX:ACADEMY": {
+    "path": "/logos/academy-press.png",
+    "source": "https://academypress-plc.com/",
+    "asset": "https://academypress-plc.com/favicon.ico"
+  }
+}

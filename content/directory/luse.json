@@ -1,0 +1,226 @@
+[
+ {
+  "name": "AECI Mining Explosives Plc",
+  "ticker": "AECI",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambia Sugar Plc",
+  "ticker": "ZSUG",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambia National Commercial Bank Plc",
+  "ticker": "ZNCO",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Airtel Networks Plc",
+  "ticker": "ATEL",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambia Breweries Plc",
+  "ticker": "ZABR",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Chilanga Cement Plc",
+  "ticker": "CHIL",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Copperbelt Energy Corporation Plc",
+  "ticker": "CECZ",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · market board",
+  "sourceUrl": "https://www.luse.co.zm/",
+  "checked": "2026-12-09",
+  "aliases": [
+   "CEC"
+  ],
+  "asOf": "2026-12-07"
+ },
+ {
+  "name": "Standard Chartered Bank Zambia Plc",
+  "ticker": "SCBL",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambia Forestry and Forest Industries Corporation Plc",
+  "ticker": "ZFCO",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Real Estate Investment Zambia Plc",
+  "ticker": "REIZUSD",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · market board",
+  "sourceUrl": "https://www.luse.co.zm/",
+  "checked": "2026-12-09",
+  "aliases": [
+   "REIZ"
+  ],
+  "asOf": "2026-12-07",
+  "currency": "USD"
+ },
+ {
+  "name": "Zambia Consolidated Copper Mines – Investment Holding Plc",
+  "ticker": "ZCCM-IH",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · market board",
+  "sourceUrl": "https://www.luse.co.zm/",
+  "checked": "2026-12-09",
+  "aliases": [
+   "ZCCM - IH"
+  ],
+  "asOf": "2026-12-07"
+ },
+ {
+  "name": "Klapton Reinsurance PLC",
+  "ticker": "KLRE",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · market board",
+  "sourceUrl": "https://www.luse.co.zm/",
+  "checked": "2026-12-09",
+  "aliases": [
+   "Klapton Re"
+  ],
+  "asOf": "2026-12-07"
+ },
+ {
+  "name": "Bata Zambia Plc",
+  "ticker": "BATA",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Puma Energy Plc",
+  "ticker": "PUMA",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambia Reinsurance Plc",
+  "ticker": "ZMRE",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "DCZM – DotCom Zambia Plc",
+  "ticker": "DCZM",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "National Breweries Plc",
+  "ticker": "NATB",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zambeef Plc",
+  "ticker": "ZMBF",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "British American Tobacco Zambia Plc",
+  "ticker": "BATZ",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Shoprite Holdings Plc",
+  "ticker": "SHOP",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Metal Fabricators of Zambia Plc",
+  "ticker": "ZMFA",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Madison Financial Services Plc",
+  "ticker": "MAPS",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "CCAF – CEC Africa Investments Limited Company-Plc",
+  "ticker": "CCAF",
+  "exchange": "LuSE",
+  "country": "Zambia",
+  "sourceName": "Lusaka Securities Exchange · listed companies",
+  "sourceUrl": "https://www.luse.co.zm/trading/listed-companies/",
+  "checked": "2026-12-09"
+ }
+]

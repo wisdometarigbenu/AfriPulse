@@ -1,0 +1,48 @@
+{
+  "id": "nigeria-bank-capital-zenith",
+  "title": "A higher Nigerian capital floor leads Zenith Bank to the equity market",
+  "summary": "Zenith’s offer documents connect central-bank policy directly to a capital-raising decision.",
+  "date": "2024-07-29",
+  "eventDate": "2024-03-28",
+  "country": "Nigeria",
+  "topic": "Bank regulation",
+  "companies": [
+    "zenith-bank"
+  ],
+  "fact": "The CBN’s March 2024 recapitalisation decision set a ₦500bn minimum for internationally authorised commercial banks. Zenith’s July prospectus identified that requirement as a reason for raising capital.",
+  "analysis": "An equity offer can strengthen paid-up capital. Existing owners who do not participate can end up holding a smaller percentage of the bank, and earnings must be spread over the expanded share count.",
+  "uncertainty": "The prospectus explains the intended transaction. It cannot, by itself, establish the final allotment, later return on the new capital or direction of the share price.",
+  "watch": "Compare final allotment disclosures, return on equity and earnings per share with the pre-issue figures.",
+  "source": {
+    "title": "Central Bank of Nigeria • June 2025 Financial Stability Report, box 2 (retrospective account of the March 2024 decision)",
+    "url": "https://www.cbn.gov.ng/Out/2026/FPRD/FSR%20JUNE%202025%20EDITION%20aft.pdf#page=88",
+    "period": "June 2025",
+    "eventDate": "2024-03-28",
+    "date": null
+  },
+  "published": "2026-12-07",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "directive"
+  ],
+  "paths": [
+    {
+      "company": "zenith-bank",
+      "channel": "Regulatory capital and share issuance",
+      "mechanism": "An equity offer can strengthen paid-up capital. Existing owners who do not participate can end up holding a smaller percentage of the bank, and earnings must be spread over the expanded share count.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Zenith Bank • public offer prospectus, purpose and use of proceeds",
+        "url": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=90",
+        "date": "2024-07-29"
+      }
+    }
+  ],
+  "extraSources": [
+    {
+      "title": "Zenith Bank • public offer prospectus, purpose and use of proceeds",
+      "url": "https://digital.zenithbank.com/pdfs/Offer-Prospectus.pdf#page=90",
+      "date": "2024-07-29"
+    }
+  ]
+}

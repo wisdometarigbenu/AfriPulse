@@ -1,0 +1,40 @@
+{
+  "id": "safaricom-2026-review",
+  "title": "Safaricom’s Ethiopian losses narrow",
+  "summary": "The Ethiopian network cut its half-year loss, with both local performance and currency translation affecting the Kenyan comparison.",
+  "date": "2026-11-05",
+  "country": "Kenya",
+  "topic": "Earnings",
+  "companies": [
+    "safaricom"
+  ],
+  "fact": "For the six months to September 2026, Safaricom Ethiopia reported a KSh16.6bn loss after tax, down from KSh29.1bn a year earlier. The two halves used different average birr-to-shilling exchange rates.",
+  "analysis": "A smaller subsidiary loss eases the drag on consolidated earnings. Looking at both reporting currencies helps a reader separate operational improvement from currency movements.",
+  "uncertainty": "One half-year cannot establish when the Ethiopian business will consistently cover its costs.",
+  "watch": "Compare the next Ethiopian operating result in birr and in shillings, together with finance costs.",
+  "source": {
+    "title": "Safaricom HY27 results booklet, pp. 19 and 36 (issuer document, Mwango Capital copy)",
+    "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=36",
+    "date": "2026-11-05"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-11-05",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "earnings",
+    "fx"
+  ],
+  "paths": [
+    {
+      "company": "safaricom",
+      "channel": "Currency translation and subsidiary earnings",
+      "mechanism": "A smaller subsidiary loss eases the drag on consolidated earnings. Looking at both reporting currencies helps a reader separate operational improvement from currency movements.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Safaricom HY27 results booklet, pp. 19 and 36 (issuer document, Mwango Capital copy)",
+        "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=36",
+        "date": "2026-11-05"
+      }
+    }
+  ]
+}

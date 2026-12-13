@@ -1,0 +1,402 @@
+[
+ {
+  "ticker": "ACCESS",
+  "name": "Access Bank Ghana Plc",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ADB",
+  "name": "Agricultural Development Bank",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "AGA",
+  "name": "AngloGold Ashanti Plc",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ALW",
+  "name": "Aluworks LTD",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ASG",
+  "name": "Asante Gold Corporation",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "BOPP",
+  "name": "Benso Oil Palm Plantation Ltd",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "CAL",
+  "name": "CalBank PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "CLYD",
+  "name": "Clydestone (Ghana) Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "CMLT",
+  "name": "Camelot Ghana Ltd",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "CPC",
+  "name": "Cocoa Processing Company",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "DASPHARMA",
+  "name": "Dannex Ayrton Starwin Plc.",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "EGH",
+  "name": "Ecobank Ghana PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "EGL",
+  "name": "Enterprise Group PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ETI",
+  "name": "Ecobank Transnational Incorporation",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "FML",
+  "name": "Fan Milk Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "GCB",
+  "name": "Ghana Commercial Bank Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "GGBL",
+  "name": "Guinness Ghana Breweries Plc",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "GOIL",
+  "name": "GOIL PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "MAC",
+  "name": "Mega African Capital Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "MTNGH",
+  "name": "MTN Ghana",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "PBC",
+  "name": "Produce Buying Company Ltd.",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "RBGH",
+  "name": "Republic Bank (Ghana) PLC.",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SCB",
+  "name": "Standard Chartered Bank Ghana PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SCB-PREF",
+  "name": "Standard Chartered Bank Ghana PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SIC",
+  "name": "SIC Insurance Company Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SOGEGH",
+  "name": "Societe Generale Ghana Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SWL",
+  "name": "Sam Wood Ltd.",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TBL",
+  "name": "Trust Bank Limited (THE GAMBIA)",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TLW",
+  "name": "Tullow Oil Plc",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TOTAL",
+  "name": "TotalEnergies Ghana PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "UNIL",
+  "name": "Unilever Ghana PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ALLGH",
+  "name": "Atlantic Lithium Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "FAB",
+  "name": "First Atlantic Bank PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ZEN",
+  "name": "ZEN Petroleum Holdings PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "KASA",
+  "name": "Kasapreko PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "DIGICUT",
+  "name": "Digicut Advertising and Production Limited",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "HORDS",
+  "name": "HORDS LTD",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "IIL",
+  "name": "Intravenous Infusions PLC",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "MMH",
+  "name": "Meridian-Marshalls Holdings",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "SAMBA",
+  "name": "Samba Foods Ltd",
+  "exchange": "GSE",
+  "exchangeName": "Ghana Stock Exchange",
+  "country": "Ghana",
+  "sourceUrl": "https://gse.com.gh/listed-companies/",
+  "sourceName": "Ghana Stock Exchange · issuer directory",
+  "checked": "2026-12-09"
+ }
+]

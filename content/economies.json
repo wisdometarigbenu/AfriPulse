@@ -1,0 +1,6126 @@
+[
+  {
+    "country": "Algeria",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": -5.0
+      },
+      {
+        "year": 2021,
+        "value": 3.8
+      },
+      {
+        "year": 2022,
+        "value": 3.6
+      },
+      {
+        "year": 2023,
+        "value": 4.1
+      },
+      {
+        "year": 2024,
+        "value": 3.7
+      },
+      {
+        "year": 2025,
+        "value": 3.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DZ",
+      "date": "2026-11-11"
+    },
+    "iso3": "DZA",
+    "iso2": "DZ",
+    "cpi": {
+      "country": "Algeria",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.4
+        },
+        {
+          "year": 2021,
+          "value": 7.2
+        },
+        {
+          "year": 2022,
+          "value": 9.3
+        },
+        {
+          "year": 2023,
+          "value": 9.3
+        },
+        {
+          "year": 2024,
+          "value": 4.0
+        },
+        {
+          "year": 2025,
+          "value": 1.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "DZA",
+      "iso2": "DZ"
+    },
+    "fx": {
+      "country": "Algeria",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 131.6059,
+      "series": [
+        {
+          "year": 2020,
+          "value": 126.7768
+        },
+        {
+          "year": 2021,
+          "value": 135.0641
+        },
+        {
+          "year": 2022,
+          "value": 141.995
+        },
+        {
+          "year": 2023,
+          "value": 135.8429
+        },
+        {
+          "year": 2024,
+          "value": 134.0532
+        },
+        {
+          "year": 2025,
+          "value": 131.6059
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=DZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "DZA",
+      "iso2": "DZ"
+    }
+  },
+  {
+    "country": "Angola",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": -5.3
+      },
+      {
+        "year": 2021,
+        "value": 1.1
+      },
+      {
+        "year": 2022,
+        "value": 3.6
+      },
+      {
+        "year": 2023,
+        "value": 1.3
+      },
+      {
+        "year": 2024,
+        "value": 5.0
+      },
+      {
+        "year": 2025,
+        "value": 3.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AO",
+      "date": "2026-11-11"
+    },
+    "iso3": "AGO",
+    "iso2": "AO",
+    "cpi": {
+      "country": "Angola",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 20.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 22.3
+        },
+        {
+          "year": 2021,
+          "value": 25.8
+        },
+        {
+          "year": 2022,
+          "value": 21.4
+        },
+        {
+          "year": 2023,
+          "value": 13.6
+        },
+        {
+          "year": 2024,
+          "value": 28.2
+        },
+        {
+          "year": 2025,
+          "value": 20.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AO",
+        "date": "2026-11-11"
+      },
+      "iso3": "AGO",
+      "iso2": "AO"
+    },
+    "fx": {
+      "country": "Angola",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 911.993,
+      "series": [
+        {
+          "year": 2020,
+          "value": 578.2588
+        },
+        {
+          "year": 2021,
+          "value": 631.442
+        },
+        {
+          "year": 2022,
+          "value": 460.5675
+        },
+        {
+          "year": 2023,
+          "value": 685.0202
+        },
+        {
+          "year": 2024,
+          "value": 869.8462
+        },
+        {
+          "year": 2025,
+          "value": 911.993
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=AO",
+        "date": "2026-11-11"
+      },
+      "iso3": "AGO",
+      "iso2": "AO"
+    }
+  },
+  {
+    "country": "Benin",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 8.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": 3.8
+      },
+      {
+        "year": 2021,
+        "value": 7.2
+      },
+      {
+        "year": 2022,
+        "value": 6.3
+      },
+      {
+        "year": 2023,
+        "value": 6.4
+      },
+      {
+        "year": 2024,
+        "value": 7.5
+      },
+      {
+        "year": 2025,
+        "value": 8.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BJ",
+      "date": "2026-11-11"
+    },
+    "iso3": "BEN",
+    "iso2": "BJ",
+    "cpi": {
+      "country": "Benin",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3.0
+        },
+        {
+          "year": 2021,
+          "value": 1.7
+        },
+        {
+          "year": 2022,
+          "value": 1.4
+        },
+        {
+          "year": 2023,
+          "value": 2.7
+        },
+        {
+          "year": 2024,
+          "value": 1.2
+        },
+        {
+          "year": 2025,
+          "value": 1.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BJ",
+        "date": "2026-11-11"
+      },
+      "iso3": "BEN",
+      "iso2": "BJ"
+    },
+    "fx": {
+      "country": "Benin",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 574.2945
+        },
+        {
+          "year": 2021,
+          "value": 554.6078
+        },
+        {
+          "year": 2022,
+          "value": 622.9123
+        },
+        {
+          "year": 2023,
+          "value": 606.655
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=BJ",
+        "date": "2026-11-11"
+      },
+      "iso3": "BEN",
+      "iso2": "BJ"
+    }
+  },
+  {
+    "country": "Botswana",
+    "region": "Southern Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": -0.7,
+    "series": [
+      {
+        "year": 2020,
+        "value": -8.7
+      },
+      {
+        "year": 2021,
+        "value": 11.9
+      },
+      {
+        "year": 2022,
+        "value": 5.5
+      },
+      {
+        "year": 2023,
+        "value": 3.2
+      },
+      {
+        "year": 2024,
+        "value": -2.8
+      },
+      {
+        "year": 2025,
+        "value": -0.7
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BW",
+      "date": "2026-11-11"
+    },
+    "iso3": "BWA",
+    "iso2": "BW",
+    "cpi": {
+      "country": "Botswana",
+      "region": "Southern Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 2.7,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.9
+        },
+        {
+          "year": 2021,
+          "value": 7.2
+        },
+        {
+          "year": 2022,
+          "value": 11.7
+        },
+        {
+          "year": 2023,
+          "value": 5.1
+        },
+        {
+          "year": 2024,
+          "value": 2.8
+        },
+        {
+          "year": 2025,
+          "value": 2.7
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BW",
+        "date": "2026-11-11"
+      },
+      "iso3": "BWA",
+      "iso2": "BW"
+    },
+    "fx": {
+      "country": "Botswana",
+      "region": "Southern Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 13.5024,
+      "series": [
+        {
+          "year": 2020,
+          "value": 11.4562
+        },
+        {
+          "year": 2021,
+          "value": 11.0873
+        },
+        {
+          "year": 2022,
+          "value": 12.3688
+        },
+        {
+          "year": 2023,
+          "value": 13.5964
+        },
+        {
+          "year": 2024,
+          "value": 13.5631
+        },
+        {
+          "year": 2025,
+          "value": 13.5024
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=BW",
+        "date": "2026-11-11"
+      },
+      "iso3": "BWA",
+      "iso2": "BW"
+    }
+  },
+  {
+    "country": "Burkina Faso",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.3,
+    "series": [
+      {
+        "year": 2020,
+        "value": 2.0
+      },
+      {
+        "year": 2021,
+        "value": 6.9
+      },
+      {
+        "year": 2022,
+        "value": 1.6
+      },
+      {
+        "year": 2023,
+        "value": 3.0
+      },
+      {
+        "year": 2024,
+        "value": 4.8
+      },
+      {
+        "year": 2025,
+        "value": 5.3
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BF",
+      "date": "2026-11-11"
+    },
+    "iso3": "BFA",
+    "iso2": "BF",
+    "cpi": {
+      "country": "Burkina Faso",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": -0.6,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.9
+        },
+        {
+          "year": 2021,
+          "value": 3.7
+        },
+        {
+          "year": 2022,
+          "value": 14.3
+        },
+        {
+          "year": 2023,
+          "value": 0.7
+        },
+        {
+          "year": 2024,
+          "value": 4.2
+        },
+        {
+          "year": 2025,
+          "value": -0.6
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BF",
+        "date": "2026-11-11"
+      },
+      "iso3": "BFA",
+      "iso2": "BF"
+    },
+    "fx": {
+      "country": "Burkina Faso",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=BF",
+        "date": "2026-11-11"
+      },
+      "iso3": "BFA",
+      "iso2": "BF"
+    }
+  },
+  {
+    "country": "Burundi",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.2,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.3
+      },
+      {
+        "year": 2021,
+        "value": 3.2
+      },
+      {
+        "year": 2022,
+        "value": 2.3
+      },
+      {
+        "year": 2023,
+        "value": 3.3
+      },
+      {
+        "year": 2024,
+        "value": 4.1
+      },
+      {
+        "year": 2025,
+        "value": 4.2
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BI",
+      "date": "2026-11-11"
+    },
+    "iso3": "BDI",
+    "iso2": "BI",
+    "cpi": {
+      "country": "Burundi",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 34.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 7.3
+        },
+        {
+          "year": 2021,
+          "value": 8.4
+        },
+        {
+          "year": 2022,
+          "value": 18.8
+        },
+        {
+          "year": 2023,
+          "value": 26.9
+        },
+        {
+          "year": 2024,
+          "value": 20.2
+        },
+        {
+          "year": 2025,
+          "value": 34.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BI",
+        "date": "2026-11-11"
+      },
+      "iso3": "BDI",
+      "iso2": "BI"
+    },
+    "fx": {
+      "country": "Burundi",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 2943.1375,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1915.0462
+        },
+        {
+          "year": 2021,
+          "value": 1975.9509
+        },
+        {
+          "year": 2022,
+          "value": 2034.3066
+        },
+        {
+          "year": 2023,
+          "value": 2574.0517
+        },
+        {
+          "year": 2024,
+          "value": 2885.2455
+        },
+        {
+          "year": 2025,
+          "value": 2943.1375
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=BI",
+        "date": "2026-11-11"
+      },
+      "iso3": "BDI",
+      "iso2": "BI"
+    }
+  },
+  {
+    "country": "Cabo Verde",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.3,
+    "series": [
+      {
+        "year": 2020,
+        "value": -20.8
+      },
+      {
+        "year": 2021,
+        "value": 7.0
+      },
+      {
+        "year": 2022,
+        "value": 15.8
+      },
+      {
+        "year": 2023,
+        "value": 4.8
+      },
+      {
+        "year": 2024,
+        "value": 7.0
+      },
+      {
+        "year": 2025,
+        "value": 6.3
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CV",
+      "date": "2026-11-11"
+    },
+    "iso3": "CPV",
+    "iso2": "CV",
+    "cpi": {
+      "country": "Cabo Verde",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 2.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 0.6
+        },
+        {
+          "year": 2021,
+          "value": 1.9
+        },
+        {
+          "year": 2022,
+          "value": 7.9
+        },
+        {
+          "year": 2023,
+          "value": 3.7
+        },
+        {
+          "year": 2024,
+          "value": 1.0
+        },
+        {
+          "year": 2025,
+          "value": 2.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CV",
+        "date": "2026-11-11"
+      },
+      "iso3": "CPV",
+      "iso2": "CV"
+    },
+    "fx": {
+      "country": "Cabo Verde",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 97.8632,
+      "series": [
+        {
+          "year": 2020,
+          "value": 96.7957
+        },
+        {
+          "year": 2021,
+          "value": 93.2181
+        },
+        {
+          "year": 2022,
+          "value": 104.8631
+        },
+        {
+          "year": 2023,
+          "value": 101.8048
+        },
+        {
+          "year": 2024,
+          "value": 101.922
+        },
+        {
+          "year": 2025,
+          "value": 97.8632
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CV",
+        "date": "2026-11-11"
+      },
+      "iso3": "CPV",
+      "iso2": "CV"
+    }
+  },
+  {
+    "country": "Cameroon",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.2,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.3
+      },
+      {
+        "year": 2021,
+        "value": 3.3
+      },
+      {
+        "year": 2022,
+        "value": 3.7
+      },
+      {
+        "year": 2023,
+        "value": 3.3
+      },
+      {
+        "year": 2024,
+        "value": 3.5
+      },
+      {
+        "year": 2025,
+        "value": 3.2
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CM",
+      "date": "2026-11-11"
+    },
+    "iso3": "CMR",
+    "iso2": "CM",
+    "cpi": {
+      "country": "Cameroon",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.4
+        },
+        {
+          "year": 2021,
+          "value": 2.3
+        },
+        {
+          "year": 2022,
+          "value": 6.2
+        },
+        {
+          "year": 2023,
+          "value": 7.4
+        },
+        {
+          "year": 2024,
+          "value": 4.5
+        },
+        {
+          "year": 2025,
+          "value": 3.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CM",
+        "date": "2026-11-11"
+      },
+      "iso3": "CMR",
+      "iso2": "CM"
+    },
+    "fx": {
+      "country": "Cameroon",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CM",
+        "date": "2026-11-11"
+      },
+      "iso3": "CMR",
+      "iso2": "CM"
+    }
+  },
+  {
+    "country": "Central African Republic",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.9
+      },
+      {
+        "year": 2021,
+        "value": 1.0
+      },
+      {
+        "year": 2022,
+        "value": 0.5
+      },
+      {
+        "year": 2023,
+        "value": 0.7
+      },
+      {
+        "year": 2024,
+        "value": 1.5
+      },
+      {
+        "year": 2025,
+        "value": 4.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CF",
+      "date": "2026-11-11"
+    },
+    "iso3": "CAF",
+    "iso2": "CF",
+    "cpi": {
+      "country": "Central African Republic",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.0,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.7
+        },
+        {
+          "year": 2021,
+          "value": 4.3
+        },
+        {
+          "year": 2022,
+          "value": 5.6
+        },
+        {
+          "year": 2023,
+          "value": 3.0
+        },
+        {
+          "year": 2024,
+          "value": 1.5
+        },
+        {
+          "year": 2025,
+          "value": 1.0
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CF",
+        "date": "2026-11-11"
+      },
+      "iso3": "CAF",
+      "iso2": "CF"
+    },
+    "fx": {
+      "country": "Central African Republic",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CF",
+        "date": "2026-11-11"
+      },
+      "iso3": "CAF",
+      "iso2": "CF"
+    }
+  },
+  {
+    "country": "Chad",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.6,
+    "series": [
+      {
+        "year": 2020,
+        "value": -0.4
+      },
+      {
+        "year": 2021,
+        "value": 0.3
+      },
+      {
+        "year": 2022,
+        "value": 4.1
+      },
+      {
+        "year": 2023,
+        "value": 4.0
+      },
+      {
+        "year": 2024,
+        "value": 5.0
+      },
+      {
+        "year": 2025,
+        "value": 5.6
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TD",
+      "date": "2026-11-11"
+    },
+    "iso3": "TCD",
+    "iso2": "TD",
+    "cpi": {
+      "country": "Chad",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": -3.9,
+      "series": [
+        {
+          "year": 2020,
+          "value": 4.5
+        },
+        {
+          "year": 2021,
+          "value": -0.8
+        },
+        {
+          "year": 2022,
+          "value": 5.8
+        },
+        {
+          "year": 2023,
+          "value": 10.8
+        },
+        {
+          "year": 2024,
+          "value": 8.9
+        },
+        {
+          "year": 2025,
+          "value": -3.9
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TD",
+        "date": "2026-11-11"
+      },
+      "iso3": "TCD",
+      "iso2": "TD"
+    },
+    "fx": {
+      "country": "Chad",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=TD",
+        "date": "2026-11-11"
+      },
+      "iso3": "TCD",
+      "iso2": "TD"
+    }
+  },
+  {
+    "country": "Comoros",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": -0.2
+      },
+      {
+        "year": 2021,
+        "value": 2.0
+      },
+      {
+        "year": 2022,
+        "value": 2.5
+      },
+      {
+        "year": 2023,
+        "value": 3.2
+      },
+      {
+        "year": 2024,
+        "value": 3.3
+      },
+      {
+        "year": 2025,
+        "value": 3.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KM",
+      "date": "2026-11-11"
+    },
+    "iso3": "COM",
+    "iso2": "KM",
+    "cpi": {
+      "country": "Comoros",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 0.8
+        },
+        {
+          "year": 2021,
+          "value": -0.0
+        },
+        {
+          "year": 2022,
+          "value": 12.5
+        },
+        {
+          "year": 2023,
+          "value": 8.4
+        },
+        {
+          "year": 2024,
+          "value": 5.1
+        },
+        {
+          "year": 2025,
+          "value": 3.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KM",
+        "date": "2026-11-11"
+      },
+      "iso3": "COM",
+      "iso2": "KM"
+    },
+    "fx": {
+      "country": "Comoros",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 435.3762,
+      "series": [
+        {
+          "year": 2020,
+          "value": 430.7209
+        },
+        {
+          "year": 2021,
+          "value": 415.9558
+        },
+        {
+          "year": 2022,
+          "value": 467.1843
+        },
+        {
+          "year": 2023,
+          "value": 454.9912
+        },
+        {
+          "year": 2024,
+          "value": 454.5239
+        },
+        {
+          "year": 2025,
+          "value": 435.3762
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KM",
+        "date": "2026-11-11"
+      },
+      "iso3": "COM",
+      "iso2": "KM"
+    }
+  },
+  {
+    "country": "Côte d’Ivoire",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.7
+      },
+      {
+        "year": 2021,
+        "value": 7.1
+      },
+      {
+        "year": 2022,
+        "value": 6.4
+      },
+      {
+        "year": 2023,
+        "value": 6.6
+      },
+      {
+        "year": 2024,
+        "value": 6.0
+      },
+      {
+        "year": 2025,
+        "value": 6.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CI",
+      "date": "2026-11-11"
+    },
+    "iso3": "CIV",
+    "iso2": "CI",
+    "cpi": {
+      "country": "Côte d’Ivoire",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 0.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.4
+        },
+        {
+          "year": 2021,
+          "value": 4.2
+        },
+        {
+          "year": 2022,
+          "value": 5.2
+        },
+        {
+          "year": 2023,
+          "value": 4.4
+        },
+        {
+          "year": 2024,
+          "value": 3.5
+        },
+        {
+          "year": 2025,
+          "value": 0.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CI",
+        "date": "2026-11-11"
+      },
+      "iso3": "CIV",
+      "iso2": "CI"
+    },
+    "fx": {
+      "country": "Côte d’Ivoire",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CI",
+        "date": "2026-11-11"
+      },
+      "iso3": "CIV",
+      "iso2": "CI"
+    }
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.8
+      },
+      {
+        "year": 2021,
+        "value": 6.4
+      },
+      {
+        "year": 2022,
+        "value": 9.3
+      },
+      {
+        "year": 2023,
+        "value": 8.5
+      },
+      {
+        "year": 2024,
+        "value": 6.1
+      },
+      {
+        "year": 2025,
+        "value": 5.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CD",
+      "date": "2026-11-11"
+    },
+    "iso3": "COD",
+    "iso2": "CD",
+    "fx": {
+      "country": "Democratic Republic of the Congo",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 2693.2406,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1851.1222
+        },
+        {
+          "year": 2021,
+          "value": 1989.3915
+        },
+        {
+          "year": 2022,
+          "value": 2006.7082
+        },
+        {
+          "year": 2023,
+          "value": 2340.0357
+        },
+        {
+          "year": 2025,
+          "value": 2693.2406
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CD",
+        "date": "2026-11-11"
+      },
+      "iso3": "COD",
+      "iso2": "CD"
+    }
+  },
+  {
+    "country": "Djibouti",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": 1.2
+      },
+      {
+        "year": 2021,
+        "value": 4.4
+      },
+      {
+        "year": 2022,
+        "value": 5.2
+      },
+      {
+        "year": 2023,
+        "value": 6.8
+      },
+      {
+        "year": 2024,
+        "value": 7.0
+      },
+      {
+        "year": 2025,
+        "value": 6.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DJ",
+      "date": "2026-11-11"
+    },
+    "iso3": "DJI",
+    "iso2": "DJ",
+    "cpi": {
+      "country": "Djibouti",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": -0.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.8
+        },
+        {
+          "year": 2021,
+          "value": 1.2
+        },
+        {
+          "year": 2022,
+          "value": 5.2
+        },
+        {
+          "year": 2023,
+          "value": 1.4
+        },
+        {
+          "year": 2024,
+          "value": 2.1
+        },
+        {
+          "year": 2025,
+          "value": -0.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DJ",
+        "date": "2026-11-11"
+      },
+      "iso3": "DJI",
+      "iso2": "DJ"
+    },
+    "fx": {
+      "country": "Djibouti",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 177.721,
+      "series": [
+        {
+          "year": 2020,
+          "value": 177.721
+        },
+        {
+          "year": 2021,
+          "value": 177.721
+        },
+        {
+          "year": 2022,
+          "value": 177.721
+        },
+        {
+          "year": 2023,
+          "value": 177.721
+        },
+        {
+          "year": 2024,
+          "value": 177.721
+        },
+        {
+          "year": 2025,
+          "value": 177.721
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=DJ",
+        "date": "2026-11-11"
+      },
+      "iso3": "DJI",
+      "iso2": "DJ"
+    }
+  },
+  {
+    "country": "Egypt",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.4,
+    "series": [
+      {
+        "year": 2020,
+        "value": 3.6
+      },
+      {
+        "year": 2021,
+        "value": 3.3
+      },
+      {
+        "year": 2022,
+        "value": 6.6
+      },
+      {
+        "year": 2023,
+        "value": 3.8
+      },
+      {
+        "year": 2024,
+        "value": 2.4
+      },
+      {
+        "year": 2025,
+        "value": 4.4
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EG",
+      "date": "2026-11-11"
+    },
+    "iso3": "EGY",
+    "iso2": "EG",
+    "cpi": {
+      "country": "Egypt",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 14.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.0
+        },
+        {
+          "year": 2021,
+          "value": 5.2
+        },
+        {
+          "year": 2022,
+          "value": 13.9
+        },
+        {
+          "year": 2023,
+          "value": 33.9
+        },
+        {
+          "year": 2024,
+          "value": 28.3
+        },
+        {
+          "year": 2025,
+          "value": 14.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EG",
+        "date": "2026-11-11"
+      },
+      "iso3": "EGY",
+      "iso2": "EG"
+    },
+    "fx": {
+      "country": "Egypt",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 49.2278,
+      "series": [
+        {
+          "year": 2020,
+          "value": 15.7592
+        },
+        {
+          "year": 2021,
+          "value": 15.6445
+        },
+        {
+          "year": 2022,
+          "value": 19.1604
+        },
+        {
+          "year": 2023,
+          "value": 30.6264
+        },
+        {
+          "year": 2024,
+          "value": 45.2993
+        },
+        {
+          "year": 2025,
+          "value": 49.2278
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=EG",
+        "date": "2026-11-11"
+      },
+      "iso3": "EGY",
+      "iso2": "EG"
+    }
+  },
+  {
+    "country": "Equatorial Guinea",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": -5.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": -4.8
+      },
+      {
+        "year": 2021,
+        "value": 0.9
+      },
+      {
+        "year": 2022,
+        "value": 3.2
+      },
+      {
+        "year": 2023,
+        "value": -7.4
+      },
+      {
+        "year": 2024,
+        "value": 0.4
+      },
+      {
+        "year": 2025,
+        "value": -5.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GQ",
+      "date": "2026-11-11"
+    },
+    "iso3": "GNQ",
+    "iso2": "GQ",
+    "cpi": {
+      "country": "Equatorial Guinea",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2024,
+      "value": 2.9,
+      "series": [
+        {
+          "year": 2020,
+          "value": 4.8
+        },
+        {
+          "year": 2021,
+          "value": -0.1
+        },
+        {
+          "year": 2022,
+          "value": 4.8
+        },
+        {
+          "year": 2023,
+          "value": 2.9
+        },
+        {
+          "year": 2024,
+          "value": 2.9
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GQ",
+        "date": "2026-11-11"
+      },
+      "iso3": "GNQ",
+      "iso2": "GQ"
+    },
+    "fx": {
+      "country": "Equatorial Guinea",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GQ",
+        "date": "2026-11-11"
+      },
+      "iso3": "GNQ",
+      "iso2": "GQ"
+    }
+  },
+  {
+    "country": "Eswatini",
+    "region": "Southern Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.2,
+    "series": [
+      {
+        "year": 2020,
+        "value": -3.0
+      },
+      {
+        "year": 2021,
+        "value": 4.2
+      },
+      {
+        "year": 2022,
+        "value": 0.4
+      },
+      {
+        "year": 2023,
+        "value": 3.5
+      },
+      {
+        "year": 2024,
+        "value": 3.0
+      },
+      {
+        "year": 2025,
+        "value": 4.2
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SZ",
+      "date": "2026-11-11"
+    },
+    "iso3": "SWZ",
+    "iso2": "SZ",
+    "fx": {
+      "country": "Eswatini",
+      "region": "Southern Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 17.8889,
+      "series": [
+        {
+          "year": 2020,
+          "value": 16.4703
+        },
+        {
+          "year": 2021,
+          "value": 14.7834
+        },
+        {
+          "year": 2022,
+          "value": 16.3623
+        },
+        {
+          "year": 2023,
+          "value": 18.4536
+        },
+        {
+          "year": 2024,
+          "value": 18.3177
+        },
+        {
+          "year": 2025,
+          "value": 17.8889
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=SZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "SWZ",
+      "iso2": "SZ"
+    }
+  },
+  {
+    "country": "Ethiopia",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 9.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": 6.1
+      },
+      {
+        "year": 2021,
+        "value": 5.6
+      },
+      {
+        "year": 2022,
+        "value": 5.3
+      },
+      {
+        "year": 2023,
+        "value": 6.6
+      },
+      {
+        "year": 2024,
+        "value": 7.6
+      },
+      {
+        "year": 2025,
+        "value": 9.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ET",
+      "date": "2026-11-11"
+    },
+    "iso3": "ETH",
+    "iso2": "ET",
+    "cpi": {
+      "country": "Ethiopia",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 13.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 20.4
+        },
+        {
+          "year": 2021,
+          "value": 26.8
+        },
+        {
+          "year": 2022,
+          "value": 33.9
+        },
+        {
+          "year": 2023,
+          "value": 30.2
+        },
+        {
+          "year": 2024,
+          "value": 21.0
+        },
+        {
+          "year": 2025,
+          "value": 13.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ET",
+        "date": "2026-11-11"
+      },
+      "iso3": "ETH",
+      "iso2": "ET"
+    },
+    "fx": {
+      "country": "Ethiopia",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2024,
+      "value": 82.6013,
+      "series": [
+        {
+          "year": 2020,
+          "value": 34.9272
+        },
+        {
+          "year": 2021,
+          "value": 43.7338
+        },
+        {
+          "year": 2022,
+          "value": 51.7562
+        },
+        {
+          "year": 2023,
+          "value": 54.6009
+        },
+        {
+          "year": 2024,
+          "value": 82.6013
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ET",
+        "date": "2026-11-11"
+      },
+      "iso3": "ETH",
+      "iso2": "ET"
+    }
+  },
+  {
+    "country": "Gabon",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 2.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": -1.8
+      },
+      {
+        "year": 2021,
+        "value": 1.5
+      },
+      {
+        "year": 2022,
+        "value": 3.0
+      },
+      {
+        "year": 2023,
+        "value": 2.4
+      },
+      {
+        "year": 2024,
+        "value": 3.4
+      },
+      {
+        "year": 2025,
+        "value": 2.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GA",
+      "date": "2026-11-11"
+    },
+    "iso3": "GAB",
+    "iso2": "GA",
+    "cpi": {
+      "country": "Gabon",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.8,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.4
+        },
+        {
+          "year": 2021,
+          "value": 1.1
+        },
+        {
+          "year": 2022,
+          "value": 4.2
+        },
+        {
+          "year": 2023,
+          "value": 3.6
+        },
+        {
+          "year": 2024,
+          "value": 1.2
+        },
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GA",
+        "date": "2026-11-11"
+      },
+      "iso3": "GAB",
+      "iso2": "GA"
+    },
+    "fx": {
+      "country": "Gabon",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GA",
+        "date": "2026-11-11"
+      },
+      "iso3": "GAB",
+      "iso2": "GA"
+    }
+  },
+  {
+    "country": "Ghana",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.5
+      },
+      {
+        "year": 2021,
+        "value": 5.1
+      },
+      {
+        "year": 2022,
+        "value": 3.8
+      },
+      {
+        "year": 2023,
+        "value": 3.1
+      },
+      {
+        "year": 2024,
+        "value": 5.8
+      },
+      {
+        "year": 2025,
+        "value": 6.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GH",
+      "date": "2026-11-11"
+    },
+    "iso3": "GHA",
+    "iso2": "GH",
+    "cpi": {
+      "country": "Ghana",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 14.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9.9
+        },
+        {
+          "year": 2021,
+          "value": 10.0
+        },
+        {
+          "year": 2022,
+          "value": 31.3
+        },
+        {
+          "year": 2023,
+          "value": 38.1
+        },
+        {
+          "year": 2024,
+          "value": 22.8
+        },
+        {
+          "year": 2025,
+          "value": 14.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GH",
+        "date": "2026-11-11"
+      },
+      "iso3": "GHA",
+      "iso2": "GH"
+    },
+    "fx": {
+      "country": "Ghana",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 12.5568,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.5957
+        },
+        {
+          "year": 2021,
+          "value": 5.8057
+        },
+        {
+          "year": 2022,
+          "value": 8.2724
+        },
+        {
+          "year": 2023,
+          "value": 11.0204
+        },
+        {
+          "year": 2024,
+          "value": 14.1819
+        },
+        {
+          "year": 2025,
+          "value": 12.5568
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GH",
+        "date": "2026-11-11"
+      },
+      "iso3": "GHA",
+      "iso2": "GH"
+    }
+  },
+  {
+    "country": "Guinea",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 7.4,
+    "series": [
+      {
+        "year": 2020,
+        "value": 4.7
+      },
+      {
+        "year": 2021,
+        "value": 5.6
+      },
+      {
+        "year": 2022,
+        "value": 4.0
+      },
+      {
+        "year": 2023,
+        "value": 5.5
+      },
+      {
+        "year": 2024,
+        "value": 5.4
+      },
+      {
+        "year": 2025,
+        "value": 7.4
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GN",
+      "date": "2026-11-11"
+    },
+    "iso3": "GIN",
+    "iso2": "GN",
+    "cpi": {
+      "country": "Guinea",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.6,
+      "series": [
+        {
+          "year": 2020,
+          "value": 10.6
+        },
+        {
+          "year": 2021,
+          "value": 12.6
+        },
+        {
+          "year": 2022,
+          "value": 10.5
+        },
+        {
+          "year": 2023,
+          "value": 7.8
+        },
+        {
+          "year": 2024,
+          "value": 8.1
+        },
+        {
+          "year": 2025,
+          "value": 3.6
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GN",
+        "date": "2026-11-11"
+      },
+      "iso3": "GIN",
+      "iso2": "GN"
+    },
+    "fx": {
+      "country": "Guinea",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2020,
+      "value": 9565.0822,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9565.0822
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GN",
+        "date": "2026-11-11"
+      },
+      "iso3": "GIN",
+      "iso2": "GN"
+    }
+  },
+  {
+    "country": "Guinea-Bissau",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": 2.9
+      },
+      {
+        "year": 2021,
+        "value": 5.0
+      },
+      {
+        "year": 2022,
+        "value": 5.5
+      },
+      {
+        "year": 2023,
+        "value": 4.6
+      },
+      {
+        "year": 2024,
+        "value": 4.4
+      },
+      {
+        "year": 2025,
+        "value": 5.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GW",
+      "date": "2026-11-11"
+    },
+    "iso3": "GNB",
+    "iso2": "GW",
+    "cpi": {
+      "country": "Guinea-Bissau",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 0.9,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.1
+        },
+        {
+          "year": 2021,
+          "value": 2.2
+        },
+        {
+          "year": 2022,
+          "value": 9.4
+        },
+        {
+          "year": 2023,
+          "value": 7.1
+        },
+        {
+          "year": 2024,
+          "value": 3.8
+        },
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GW",
+        "date": "2026-11-11"
+      },
+      "iso3": "GNB",
+      "iso2": "GW"
+    },
+    "fx": {
+      "country": "Guinea-Bissau",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GW",
+        "date": "2026-11-11"
+      },
+      "iso3": "GNB",
+      "iso2": "GW"
+    }
+  },
+  {
+    "country": "Kenya",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.6,
+    "series": [
+      {
+        "year": 2020,
+        "value": -0.3
+      },
+      {
+        "year": 2021,
+        "value": 7.6
+      },
+      {
+        "year": 2022,
+        "value": 4.9
+      },
+      {
+        "year": 2023,
+        "value": 5.7
+      },
+      {
+        "year": 2024,
+        "value": 4.7
+      },
+      {
+        "year": 2025,
+        "value": 4.6
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=KE",
+      "date": "2026-11-11"
+    },
+    "iso3": "KEN",
+    "iso2": "KE",
+    "cpi": {
+      "country": "Kenya",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 4.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.4
+        },
+        {
+          "year": 2021,
+          "value": 6.1
+        },
+        {
+          "year": 2022,
+          "value": 7.7
+        },
+        {
+          "year": 2023,
+          "value": 7.7
+        },
+        {
+          "year": 2024,
+          "value": 4.5
+        },
+        {
+          "year": 2025,
+          "value": 4.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=KE",
+        "date": "2026-11-11"
+      },
+      "iso3": "KEN",
+      "iso2": "KE"
+    },
+    "fx": {
+      "country": "Kenya",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 129.3026,
+      "series": [
+        {
+          "year": 2020,
+          "value": 106.4508
+        },
+        {
+          "year": 2021,
+          "value": 109.6377
+        },
+        {
+          "year": 2022,
+          "value": 117.866
+        },
+        {
+          "year": 2023,
+          "value": 139.8464
+        },
+        {
+          "year": 2024,
+          "value": 134.8225
+        },
+        {
+          "year": 2025,
+          "value": 129.3026
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=KE",
+        "date": "2026-11-11"
+      },
+      "iso3": "KEN",
+      "iso2": "KE"
+    }
+  },
+  {
+    "country": "Lesotho",
+    "region": "Southern Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 2.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -8.2
+      },
+      {
+        "year": 2021,
+        "value": 2.3
+      },
+      {
+        "year": 2022,
+        "value": 2.4
+      },
+      {
+        "year": 2023,
+        "value": 1.7
+      },
+      {
+        "year": 2024,
+        "value": 5.2
+      },
+      {
+        "year": 2025,
+        "value": 2.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LS",
+      "date": "2026-11-11"
+    },
+    "iso3": "LSO",
+    "iso2": "LS",
+    "cpi": {
+      "country": "Lesotho",
+      "region": "Southern Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 4.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.0
+        },
+        {
+          "year": 2021,
+          "value": 6.0
+        },
+        {
+          "year": 2022,
+          "value": 8.3
+        },
+        {
+          "year": 2023,
+          "value": 6.3
+        },
+        {
+          "year": 2024,
+          "value": 6.1
+        },
+        {
+          "year": 2025,
+          "value": 4.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LS",
+        "date": "2026-11-11"
+      },
+      "iso3": "LSO",
+      "iso2": "LS"
+    },
+    "fx": {
+      "country": "Lesotho",
+      "region": "Southern Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 17.8887,
+      "series": [
+        {
+          "year": 2020,
+          "value": 16.4591
+        },
+        {
+          "year": 2021,
+          "value": 14.7787
+        },
+        {
+          "year": 2022,
+          "value": 16.3559
+        },
+        {
+          "year": 2023,
+          "value": 18.4502
+        },
+        {
+          "year": 2024,
+          "value": 18.3287
+        },
+        {
+          "year": 2025,
+          "value": 17.8887
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=LS",
+        "date": "2026-11-11"
+      },
+      "iso3": "LSO",
+      "iso2": "LS"
+    }
+  },
+  {
+    "country": "Liberia",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -3.0
+      },
+      {
+        "year": 2021,
+        "value": 5.0
+      },
+      {
+        "year": 2022,
+        "value": 4.8
+      },
+      {
+        "year": 2023,
+        "value": 4.7
+      },
+      {
+        "year": 2024,
+        "value": 4.0
+      },
+      {
+        "year": 2025,
+        "value": 5.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LR",
+      "date": "2026-11-11"
+    },
+    "iso3": "LBR",
+    "iso2": "LR",
+    "cpi": {
+      "country": "Liberia",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 8.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 17.0
+        },
+        {
+          "year": 2021,
+          "value": 7.8
+        },
+        {
+          "year": 2022,
+          "value": 7.6
+        },
+        {
+          "year": 2023,
+          "value": 10.1
+        },
+        {
+          "year": 2024,
+          "value": 8.2
+        },
+        {
+          "year": 2025,
+          "value": 8.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LR",
+        "date": "2026-11-11"
+      },
+      "iso3": "LBR",
+      "iso2": "LR"
+    },
+    "fx": {
+      "country": "Liberia",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2024,
+      "value": 191.3067,
+      "series": [
+        {
+          "year": 2020,
+          "value": 191.518
+        },
+        {
+          "year": 2021,
+          "value": 166.1537
+        },
+        {
+          "year": 2022,
+          "value": 152.9338
+        },
+        {
+          "year": 2023,
+          "value": 174.956
+        },
+        {
+          "year": 2024,
+          "value": 191.3067
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=LR",
+        "date": "2026-11-11"
+      },
+      "iso3": "LBR",
+      "iso2": "LR"
+    }
+  },
+  {
+    "country": "Libya",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 13.4,
+    "series": [
+      {
+        "year": 2020,
+        "value": -29.5
+      },
+      {
+        "year": 2021,
+        "value": 28.3
+      },
+      {
+        "year": 2022,
+        "value": -8.3
+      },
+      {
+        "year": 2023,
+        "value": 10.2
+      },
+      {
+        "year": 2024,
+        "value": 1.9
+      },
+      {
+        "year": 2025,
+        "value": 13.4
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LY",
+      "date": "2026-11-11"
+    },
+    "iso3": "LBY",
+    "iso2": "LY",
+    "cpi": {
+      "country": "Libya",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.8,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.4
+        },
+        {
+          "year": 2021,
+          "value": 2.9
+        },
+        {
+          "year": 2022,
+          "value": 4.5
+        },
+        {
+          "year": 2023,
+          "value": 2.4
+        },
+        {
+          "year": 2024,
+          "value": 2.1
+        },
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LY",
+        "date": "2026-11-11"
+      },
+      "iso3": "LBY",
+      "iso2": "LY"
+    },
+    "fx": {
+      "country": "Libya",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 5.3026,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.3887
+        },
+        {
+          "year": 2021,
+          "value": 4.5144
+        },
+        {
+          "year": 2022,
+          "value": 4.8132
+        },
+        {
+          "year": 2023,
+          "value": 4.8129
+        },
+        {
+          "year": 2024,
+          "value": 4.8322
+        },
+        {
+          "year": 2025,
+          "value": 5.3026
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=LY",
+        "date": "2026-11-11"
+      },
+      "iso3": "LBY",
+      "iso2": "LY"
+    }
+  },
+  {
+    "country": "Madagascar",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -7.1
+      },
+      {
+        "year": 2021,
+        "value": 4.7
+      },
+      {
+        "year": 2022,
+        "value": 4.1
+      },
+      {
+        "year": 2023,
+        "value": 4.2
+      },
+      {
+        "year": 2024,
+        "value": 4.3
+      },
+      {
+        "year": 2025,
+        "value": 3.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MG",
+      "date": "2026-11-11"
+    },
+    "iso3": "MDG",
+    "iso2": "MG",
+    "cpi": {
+      "country": "Madagascar",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 8.1,
+      "series": [
+        {
+          "year": 2020,
+          "value": 4.2
+        },
+        {
+          "year": 2021,
+          "value": 5.8
+        },
+        {
+          "year": 2022,
+          "value": 8.2
+        },
+        {
+          "year": 2023,
+          "value": 9.9
+        },
+        {
+          "year": 2024,
+          "value": 7.6
+        },
+        {
+          "year": 2025,
+          "value": 8.1
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MG",
+        "date": "2026-11-11"
+      },
+      "iso3": "MDG",
+      "iso2": "MG"
+    },
+    "fx": {
+      "country": "Madagascar",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 4529.7513,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3787.7541
+        },
+        {
+          "year": 2021,
+          "value": 3829.9778
+        },
+        {
+          "year": 2022,
+          "value": 4096.1162
+        },
+        {
+          "year": 2023,
+          "value": 4429.5792
+        },
+        {
+          "year": 2024,
+          "value": 4525.4247
+        },
+        {
+          "year": 2025,
+          "value": 4529.7513
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MG",
+        "date": "2026-11-11"
+      },
+      "iso3": "MDG",
+      "iso2": "MG"
+    }
+  },
+  {
+    "country": "Malawi",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 1.9,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.8
+      },
+      {
+        "year": 2021,
+        "value": 4.6
+      },
+      {
+        "year": 2022,
+        "value": 0.9
+      },
+      {
+        "year": 2023,
+        "value": 1.9
+      },
+      {
+        "year": 2024,
+        "value": 1.7
+      },
+      {
+        "year": 2025,
+        "value": 1.9
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MW",
+      "date": "2026-11-11"
+    },
+    "iso3": "MWI",
+    "iso2": "MW",
+    "cpi": {
+      "country": "Malawi",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 28.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 8.6
+        },
+        {
+          "year": 2021,
+          "value": 9.3
+        },
+        {
+          "year": 2022,
+          "value": 21.0
+        },
+        {
+          "year": 2023,
+          "value": 28.8
+        },
+        {
+          "year": 2024,
+          "value": 32.2
+        },
+        {
+          "year": 2025,
+          "value": 28.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MW",
+        "date": "2026-11-11"
+      },
+      "iso3": "MWI",
+      "iso2": "MW"
+    },
+    "fx": {
+      "country": "Malawi",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2023,
+      "value": 1161.0944,
+      "series": [
+        {
+          "year": 2020,
+          "value": 749.5275
+        },
+        {
+          "year": 2021,
+          "value": 805.8997
+        },
+        {
+          "year": 2022,
+          "value": 949.039
+        },
+        {
+          "year": 2023,
+          "value": 1161.0944
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MW",
+        "date": "2026-11-11"
+      },
+      "iso3": "MWI",
+      "iso2": "MW"
+    }
+  },
+  {
+    "country": "Mali",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.6,
+    "series": [
+      {
+        "year": 2020,
+        "value": -1.2
+      },
+      {
+        "year": 2021,
+        "value": 3.1
+      },
+      {
+        "year": 2022,
+        "value": 3.7
+      },
+      {
+        "year": 2023,
+        "value": 4.8
+      },
+      {
+        "year": 2024,
+        "value": 5.0
+      },
+      {
+        "year": 2025,
+        "value": 5.6
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ML",
+      "date": "2026-11-11"
+    },
+    "iso3": "MLI",
+    "iso2": "ML",
+    "cpi": {
+      "country": "Mali",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 0.4
+        },
+        {
+          "year": 2021,
+          "value": 3.9
+        },
+        {
+          "year": 2022,
+          "value": 9.6
+        },
+        {
+          "year": 2023,
+          "value": 2.1
+        },
+        {
+          "year": 2024,
+          "value": 3.2
+        },
+        {
+          "year": 2025,
+          "value": 3.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ML",
+        "date": "2026-11-11"
+      },
+      "iso3": "MLI",
+      "iso2": "ML"
+    },
+    "fx": {
+      "country": "Mali",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ML",
+        "date": "2026-11-11"
+      },
+      "iso3": "MLI",
+      "iso2": "ML"
+    }
+  },
+  {
+    "country": "Mauritania",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -0.4
+      },
+      {
+        "year": 2021,
+        "value": 0.7
+      },
+      {
+        "year": 2022,
+        "value": 6.8
+      },
+      {
+        "year": 2023,
+        "value": 6.8
+      },
+      {
+        "year": 2024,
+        "value": 6.3
+      },
+      {
+        "year": 2025,
+        "value": 4.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MR",
+      "date": "2026-11-11"
+    },
+    "iso3": "MRT",
+    "iso2": "MR",
+    "cpi": {
+      "country": "Mauritania",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.5,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.4
+        },
+        {
+          "year": 2021,
+          "value": 3.6
+        },
+        {
+          "year": 2022,
+          "value": 9.5
+        },
+        {
+          "year": 2023,
+          "value": 5.0
+        },
+        {
+          "year": 2024,
+          "value": 2.5
+        },
+        {
+          "year": 2025,
+          "value": 1.5
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MR",
+        "date": "2026-11-11"
+      },
+      "iso3": "MRT",
+      "iso2": "MR"
+    },
+    "fx": {
+      "country": "Mauritania",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2023,
+      "value": 36.4892,
+      "series": [
+        {
+          "year": 2020,
+          "value": 37.1892
+        },
+        {
+          "year": 2021,
+          "value": 36.0633
+        },
+        {
+          "year": 2022,
+          "value": 36.935
+        },
+        {
+          "year": 2023,
+          "value": 36.4892
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MR",
+        "date": "2026-11-11"
+      },
+      "iso3": "MRT",
+      "iso2": "MR"
+    }
+  },
+  {
+    "country": "Mauritius",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.2,
+    "series": [
+      {
+        "year": 2020,
+        "value": -14.2
+      },
+      {
+        "year": 2021,
+        "value": 3.3
+      },
+      {
+        "year": 2022,
+        "value": 8.3
+      },
+      {
+        "year": 2023,
+        "value": 4.7
+      },
+      {
+        "year": 2024,
+        "value": 4.9
+      },
+      {
+        "year": 2025,
+        "value": 3.2
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MU",
+      "date": "2026-11-11"
+    },
+    "iso3": "MUS",
+    "iso2": "MU",
+    "cpi": {
+      "country": "Mauritius",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.7,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.6
+        },
+        {
+          "year": 2021,
+          "value": 4.0
+        },
+        {
+          "year": 2022,
+          "value": 10.8
+        },
+        {
+          "year": 2023,
+          "value": 7.1
+        },
+        {
+          "year": 2024,
+          "value": 3.6
+        },
+        {
+          "year": 2025,
+          "value": 3.7
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MU",
+        "date": "2026-11-11"
+      },
+      "iso3": "MUS",
+      "iso2": "MU"
+    },
+    "fx": {
+      "country": "Mauritius",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 45.997,
+      "series": [
+        {
+          "year": 2020,
+          "value": 39.3469
+        },
+        {
+          "year": 2021,
+          "value": 41.6921
+        },
+        {
+          "year": 2022,
+          "value": 44.1828
+        },
+        {
+          "year": 2023,
+          "value": 45.2672
+        },
+        {
+          "year": 2024,
+          "value": 46.4147
+        },
+        {
+          "year": 2025,
+          "value": 45.997
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MU",
+        "date": "2026-11-11"
+      },
+      "iso3": "MUS",
+      "iso2": "MU"
+    }
+  },
+  {
+    "country": "Morocco",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.6,
+    "series": [
+      {
+        "year": 2020,
+        "value": -7.2
+      },
+      {
+        "year": 2021,
+        "value": 8.2
+      },
+      {
+        "year": 2022,
+        "value": 1.8
+      },
+      {
+        "year": 2023,
+        "value": 3.7
+      },
+      {
+        "year": 2024,
+        "value": 3.8
+      },
+      {
+        "year": 2025,
+        "value": 4.6
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MA",
+      "date": "2026-11-11"
+    },
+    "iso3": "MAR",
+    "iso2": "MA",
+    "cpi": {
+      "country": "Morocco",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 0.7,
+      "series": [
+        {
+          "year": 2020,
+          "value": 0.7
+        },
+        {
+          "year": 2021,
+          "value": 1.4
+        },
+        {
+          "year": 2022,
+          "value": 6.7
+        },
+        {
+          "year": 2023,
+          "value": 6.1
+        },
+        {
+          "year": 2024,
+          "value": 1.0
+        },
+        {
+          "year": 2025,
+          "value": 0.7
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MA",
+        "date": "2026-11-11"
+      },
+      "iso3": "MAR",
+      "iso2": "MA"
+    },
+    "fx": {
+      "country": "Morocco",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 9.3503,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9.4968
+        },
+        {
+          "year": 2021,
+          "value": 8.9885
+        },
+        {
+          "year": 2022,
+          "value": 10.1607
+        },
+        {
+          "year": 2023,
+          "value": 10.1314
+        },
+        {
+          "year": 2024,
+          "value": 9.9424
+        },
+        {
+          "year": 2025,
+          "value": 9.3503
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MA",
+        "date": "2026-11-11"
+      },
+      "iso3": "MAR",
+      "iso2": "MA"
+    }
+  },
+  {
+    "country": "Mozambique",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": -0.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": -1.2
+      },
+      {
+        "year": 2021,
+        "value": 2.4
+      },
+      {
+        "year": 2022,
+        "value": 4.4
+      },
+      {
+        "year": 2023,
+        "value": 5.5
+      },
+      {
+        "year": 2024,
+        "value": 2.1
+      },
+      {
+        "year": 2025,
+        "value": -0.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MZ",
+      "date": "2026-11-11"
+    },
+    "iso3": "MOZ",
+    "iso2": "MZ",
+    "cpi": {
+      "country": "Mozambique",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 4.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3.5
+        },
+        {
+          "year": 2021,
+          "value": 6.4
+        },
+        {
+          "year": 2022,
+          "value": 10.3
+        },
+        {
+          "year": 2023,
+          "value": 7.1
+        },
+        {
+          "year": 2024,
+          "value": 4.1
+        },
+        {
+          "year": 2025,
+          "value": 4.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "MOZ",
+      "iso2": "MZ"
+    },
+    "fx": {
+      "country": "Mozambique",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2024,
+      "value": 63.905,
+      "series": [
+        {
+          "year": 2020,
+          "value": 69.465
+        },
+        {
+          "year": 2021,
+          "value": 65.465
+        },
+        {
+          "year": 2022,
+          "value": 63.8508
+        },
+        {
+          "year": 2023,
+          "value": 63.8858
+        },
+        {
+          "year": 2024,
+          "value": 63.905
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=MZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "MOZ",
+      "iso2": "MZ"
+    }
+  },
+  {
+    "country": "Namibia",
+    "region": "Southern Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 1.7,
+    "series": [
+      {
+        "year": 2020,
+        "value": -8.1
+      },
+      {
+        "year": 2021,
+        "value": 3.6
+      },
+      {
+        "year": 2022,
+        "value": 5.4
+      },
+      {
+        "year": 2023,
+        "value": 4.3
+      },
+      {
+        "year": 2024,
+        "value": 3.8
+      },
+      {
+        "year": 2025,
+        "value": 1.7
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NA",
+      "date": "2026-11-11"
+    },
+    "iso3": "NAM",
+    "iso2": "NA",
+    "cpi": {
+      "country": "Namibia",
+      "region": "Southern Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.5,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.2
+        },
+        {
+          "year": 2021,
+          "value": 3.6
+        },
+        {
+          "year": 2022,
+          "value": 6.1
+        },
+        {
+          "year": 2023,
+          "value": 5.9
+        },
+        {
+          "year": 2024,
+          "value": 4.2
+        },
+        {
+          "year": 2025,
+          "value": 3.5
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NA",
+        "date": "2026-11-11"
+      },
+      "iso3": "NAM",
+      "iso2": "NA"
+    },
+    "fx": {
+      "country": "Namibia",
+      "region": "Southern Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 17.8887,
+      "series": [
+        {
+          "year": 2020,
+          "value": 16.4633
+        },
+        {
+          "year": 2021,
+          "value": 14.7787
+        },
+        {
+          "year": 2022,
+          "value": 16.3559
+        },
+        {
+          "year": 2023,
+          "value": 18.4463
+        },
+        {
+          "year": 2024,
+          "value": 18.3287
+        },
+        {
+          "year": 2025,
+          "value": 17.8887
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=NA",
+        "date": "2026-11-11"
+      },
+      "iso3": "NAM",
+      "iso2": "NA"
+    }
+  },
+  {
+    "country": "Niger",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 7.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": 4.5
+      },
+      {
+        "year": 2021,
+        "value": 1.1
+      },
+      {
+        "year": 2022,
+        "value": 12.2
+      },
+      {
+        "year": 2023,
+        "value": 2.6
+      },
+      {
+        "year": 2024,
+        "value": 8.3
+      },
+      {
+        "year": 2025,
+        "value": 7.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NE",
+      "date": "2026-11-11"
+    },
+    "iso3": "NER",
+    "iso2": "NE",
+    "cpi": {
+      "country": "Niger",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": -4.5,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.9
+        },
+        {
+          "year": 2021,
+          "value": 3.8
+        },
+        {
+          "year": 2022,
+          "value": 4.2
+        },
+        {
+          "year": 2023,
+          "value": 3.7
+        },
+        {
+          "year": 2024,
+          "value": 9.1
+        },
+        {
+          "year": 2025,
+          "value": -4.5
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NE",
+        "date": "2026-11-11"
+      },
+      "iso3": "NER",
+      "iso2": "NE"
+    },
+    "fx": {
+      "country": "Niger",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=NE",
+        "date": "2026-11-11"
+      },
+      "iso3": "NER",
+      "iso2": "NE"
+    }
+  },
+  {
+    "country": "Nigeria",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -6.4
+      },
+      {
+        "year": 2021,
+        "value": 1.1
+      },
+      {
+        "year": 2022,
+        "value": 4.3
+      },
+      {
+        "year": 2023,
+        "value": 3.3
+      },
+      {
+        "year": 2024,
+        "value": 4.1
+      },
+      {
+        "year": 2025,
+        "value": 4.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=NG",
+      "date": "2026-11-11"
+    },
+    "iso3": "NGA",
+    "iso2": "NG",
+    "cpi": {
+      "country": "Nigeria",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 23.0,
+      "series": [
+        {
+          "year": 2020,
+          "value": 13.2
+        },
+        {
+          "year": 2021,
+          "value": 17.0
+        },
+        {
+          "year": 2022,
+          "value": 18.8
+        },
+        {
+          "year": 2023,
+          "value": 24.7
+        },
+        {
+          "year": 2024,
+          "value": 33.2
+        },
+        {
+          "year": 2025,
+          "value": 23.0
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=NG",
+        "date": "2026-11-11"
+      },
+      "iso3": "NGA",
+      "iso2": "NG"
+    },
+    "fx": {
+      "country": "Nigeria",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 1518.3809,
+      "series": [
+        {
+          "year": 2020,
+          "value": 358.8108
+        },
+        {
+          "year": 2021,
+          "value": 401.152
+        },
+        {
+          "year": 2022,
+          "value": 425.9792
+        },
+        {
+          "year": 2023,
+          "value": 645.1941
+        },
+        {
+          "year": 2024,
+          "value": 1478.9652
+        },
+        {
+          "year": 2025,
+          "value": 1518.3809
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=NG",
+        "date": "2026-11-11"
+      },
+      "iso3": "NGA",
+      "iso2": "NG"
+    }
+  },
+  {
+    "country": "Republic of the Congo",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": -6.3
+      },
+      {
+        "year": 2021,
+        "value": 1.0
+      },
+      {
+        "year": 2022,
+        "value": 1.5
+      },
+      {
+        "year": 2023,
+        "value": 1.9
+      },
+      {
+        "year": 2024,
+        "value": 2.1
+      },
+      {
+        "year": 2025,
+        "value": 3.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CG",
+      "date": "2026-11-11"
+    },
+    "iso3": "COG",
+    "iso2": "CG",
+    "cpi": {
+      "country": "Republic of the Congo",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 2.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.8
+        },
+        {
+          "year": 2021,
+          "value": 1.7
+        },
+        {
+          "year": 2022,
+          "value": 3.0
+        },
+        {
+          "year": 2023,
+          "value": 4.3
+        },
+        {
+          "year": 2024,
+          "value": 3.1
+        },
+        {
+          "year": 2025,
+          "value": 2.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CG",
+        "date": "2026-11-11"
+      },
+      "iso3": "COG",
+      "iso2": "CG"
+    },
+    "fx": {
+      "country": "Republic of the Congo",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=CG",
+        "date": "2026-11-11"
+      },
+      "iso3": "COG",
+      "iso2": "CG"
+    }
+  },
+  {
+    "country": "Rwanda",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 9.4,
+    "series": [
+      {
+        "year": 2020,
+        "value": -2.8
+      },
+      {
+        "year": 2021,
+        "value": 8.4
+      },
+      {
+        "year": 2022,
+        "value": 9.8
+      },
+      {
+        "year": 2023,
+        "value": 8.6
+      },
+      {
+        "year": 2024,
+        "value": 7.2
+      },
+      {
+        "year": 2025,
+        "value": 9.4
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RW",
+      "date": "2026-11-11"
+    },
+    "iso3": "RWA",
+    "iso2": "RW",
+    "cpi": {
+      "country": "Rwanda",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 5.9,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9.9
+        },
+        {
+          "year": 2021,
+          "value": -0.4
+        },
+        {
+          "year": 2022,
+          "value": 17.7
+        },
+        {
+          "year": 2023,
+          "value": 19.8
+        },
+        {
+          "year": 2024,
+          "value": 1.8
+        },
+        {
+          "year": 2025,
+          "value": 5.9
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RW",
+        "date": "2026-11-11"
+      },
+      "iso3": "RWA",
+      "iso2": "RW"
+    },
+    "fx": {
+      "country": "Rwanda",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 1428.4783,
+      "series": [
+        {
+          "year": 2020,
+          "value": 943.278
+        },
+        {
+          "year": 2021,
+          "value": 988.6248
+        },
+        {
+          "year": 2022,
+          "value": 1030.3083
+        },
+        {
+          "year": 2023,
+          "value": 1160.0987
+        },
+        {
+          "year": 2024,
+          "value": 1318.1284
+        },
+        {
+          "year": 2025,
+          "value": 1428.4783
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=RW",
+        "date": "2026-11-11"
+      },
+      "iso3": "RWA",
+      "iso2": "RW"
+    }
+  },
+  {
+    "country": "Senegal",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.7,
+    "series": [
+      {
+        "year": 2020,
+        "value": 1.3
+      },
+      {
+        "year": 2021,
+        "value": 6.5
+      },
+      {
+        "year": 2022,
+        "value": 3.9
+      },
+      {
+        "year": 2023,
+        "value": 4.3
+      },
+      {
+        "year": 2024,
+        "value": 6.5
+      },
+      {
+        "year": 2025,
+        "value": 6.7
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SN",
+      "date": "2026-11-11"
+    },
+    "iso3": "SEN",
+    "iso2": "SN",
+    "cpi": {
+      "country": "Senegal",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 1.5,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.5
+        },
+        {
+          "year": 2021,
+          "value": 2.2
+        },
+        {
+          "year": 2022,
+          "value": 9.7
+        },
+        {
+          "year": 2023,
+          "value": 5.9
+        },
+        {
+          "year": 2024,
+          "value": 0.8
+        },
+        {
+          "year": 2025,
+          "value": 1.5
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SN",
+        "date": "2026-11-11"
+      },
+      "iso3": "SEN",
+      "iso2": "SN"
+    },
+    "fx": {
+      "country": "Senegal",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=SN",
+        "date": "2026-11-11"
+      },
+      "iso3": "SEN",
+      "iso2": "SN"
+    }
+  },
+  {
+    "country": "Seychelles",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": -11.7
+      },
+      {
+        "year": 2021,
+        "value": 0.6
+      },
+      {
+        "year": 2022,
+        "value": 9.9
+      },
+      {
+        "year": 2023,
+        "value": 5.2
+      },
+      {
+        "year": 2024,
+        "value": 3.3
+      },
+      {
+        "year": 2025,
+        "value": 5.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SC",
+      "date": "2026-11-11"
+    },
+    "iso3": "SYC",
+    "iso2": "SC",
+    "cpi": {
+      "country": "Seychelles",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 0.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.2
+        },
+        {
+          "year": 2021,
+          "value": 9.8
+        },
+        {
+          "year": 2022,
+          "value": 2.6
+        },
+        {
+          "year": 2023,
+          "value": -1.0
+        },
+        {
+          "year": 2024,
+          "value": 0.3
+        },
+        {
+          "year": 2025,
+          "value": 0.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SC",
+        "date": "2026-11-11"
+      },
+      "iso3": "SYC",
+      "iso2": "SC"
+    },
+    "fx": {
+      "country": "Seychelles",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 14.7255,
+      "series": [
+        {
+          "year": 2020,
+          "value": 17.6165
+        },
+        {
+          "year": 2021,
+          "value": 16.9205
+        },
+        {
+          "year": 2022,
+          "value": 14.2728
+        },
+        {
+          "year": 2023,
+          "value": 14.0181
+        },
+        {
+          "year": 2024,
+          "value": 14.5297
+        },
+        {
+          "year": 2025,
+          "value": 14.7255
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=SC",
+        "date": "2026-11-11"
+      },
+      "iso3": "SYC",
+      "iso2": "SC"
+    }
+  },
+  {
+    "country": "Sierra Leone",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 4.6,
+    "series": [
+      {
+        "year": 2020,
+        "value": -1.3
+      },
+      {
+        "year": 2021,
+        "value": 5.9
+      },
+      {
+        "year": 2022,
+        "value": 5.3
+      },
+      {
+        "year": 2023,
+        "value": 5.7
+      },
+      {
+        "year": 2024,
+        "value": 4.3
+      },
+      {
+        "year": 2025,
+        "value": 4.6
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SL",
+      "date": "2026-11-11"
+    },
+    "iso3": "SLE",
+    "iso2": "SL",
+    "cpi": {
+      "country": "Sierra Leone",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 7.5,
+      "series": [
+        {
+          "year": 2020,
+          "value": 13.4
+        },
+        {
+          "year": 2021,
+          "value": 11.9
+        },
+        {
+          "year": 2022,
+          "value": 27.2
+        },
+        {
+          "year": 2023,
+          "value": 47.6
+        },
+        {
+          "year": 2024,
+          "value": 28.6
+        },
+        {
+          "year": 2025,
+          "value": 7.5
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SL",
+        "date": "2026-11-11"
+      },
+      "iso3": "SLE",
+      "iso2": "SL"
+    },
+    "fx": {
+      "country": "Sierra Leone",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2023,
+      "value": 21.3049,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9.8299
+        },
+        {
+          "year": 2021,
+          "value": 10.4394
+        },
+        {
+          "year": 2022,
+          "value": 14.0476
+        },
+        {
+          "year": 2023,
+          "value": 21.3049
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=SL",
+        "date": "2026-11-11"
+      },
+      "iso3": "SLE",
+      "iso2": "SL"
+    }
+  },
+  {
+    "country": "Somalia",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": -2.8
+      },
+      {
+        "year": 2021,
+        "value": 3.4
+      },
+      {
+        "year": 2022,
+        "value": 2.7
+      },
+      {
+        "year": 2023,
+        "value": 4.2
+      },
+      {
+        "year": 2024,
+        "value": 4.1
+      },
+      {
+        "year": 2025,
+        "value": 3.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SO",
+      "date": "2026-11-11"
+    },
+    "iso3": "SOM",
+    "iso2": "SO"
+  },
+  {
+    "country": "South Africa",
+    "region": "Southern Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 1.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": -6.2
+      },
+      {
+        "year": 2021,
+        "value": 4.9
+      },
+      {
+        "year": 2022,
+        "value": 2.1
+      },
+      {
+        "year": 2023,
+        "value": 0.8
+      },
+      {
+        "year": 2024,
+        "value": 0.5
+      },
+      {
+        "year": 2025,
+        "value": 1.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZA",
+      "date": "2026-11-11"
+    },
+    "iso3": "ZAF",
+    "iso2": "ZA",
+    "cpi": {
+      "country": "South Africa",
+      "region": "Southern Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3.2
+        },
+        {
+          "year": 2021,
+          "value": 4.6
+        },
+        {
+          "year": 2022,
+          "value": 7.0
+        },
+        {
+          "year": 2023,
+          "value": 6.1
+        },
+        {
+          "year": 2024,
+          "value": 4.4
+        },
+        {
+          "year": 2025,
+          "value": 3.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZA",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZAF",
+      "iso2": "ZA"
+    },
+    "fx": {
+      "country": "South Africa",
+      "region": "Southern Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 17.8887,
+      "series": [
+        {
+          "year": 2020,
+          "value": 16.4591
+        },
+        {
+          "year": 2021,
+          "value": 14.7787
+        },
+        {
+          "year": 2022,
+          "value": 16.3559
+        },
+        {
+          "year": 2023,
+          "value": 18.4502
+        },
+        {
+          "year": 2024,
+          "value": 18.3287
+        },
+        {
+          "year": 2025,
+          "value": 17.8887
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ZA",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZAF",
+      "iso2": "ZA"
+    }
+  },
+  {
+    "country": "Sudan",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": -3.6
+      },
+      {
+        "year": 2021,
+        "value": -1.9
+      },
+      {
+        "year": 2022,
+        "value": -1.0
+      },
+      {
+        "year": 2023,
+        "value": -29.4
+      },
+      {
+        "year": 2024,
+        "value": -14.0
+      },
+      {
+        "year": 2025,
+        "value": 3.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SD",
+      "date": "2026-11-11"
+    },
+    "iso3": "SDN",
+    "iso2": "SD",
+    "cpi": {
+      "country": "Sudan",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2022,
+      "value": 138.8,
+      "series": [
+        {
+          "year": 2020,
+          "value": 163.3
+        },
+        {
+          "year": 2021,
+          "value": 359.1
+        },
+        {
+          "year": 2022,
+          "value": 138.8
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SD",
+        "date": "2026-11-11"
+      },
+      "iso3": "SDN",
+      "iso2": "SD"
+    },
+    "fx": {
+      "country": "Sudan",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2022,
+      "value": 546.7589,
+      "series": [
+        {
+          "year": 2020,
+          "value": 53.996
+        },
+        {
+          "year": 2021,
+          "value": 370.7906
+        },
+        {
+          "year": 2022,
+          "value": 546.7589
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=SD",
+        "date": "2026-11-11"
+      },
+      "iso3": "SDN",
+      "iso2": "SD"
+    }
+  },
+  {
+    "country": "São Tomé and Príncipe",
+    "region": "Central Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 1.0,
+    "series": [
+      {
+        "year": 2020,
+        "value": 2.6
+      },
+      {
+        "year": 2021,
+        "value": 1.9
+      },
+      {
+        "year": 2022,
+        "value": 0.2
+      },
+      {
+        "year": 2023,
+        "value": 0.4
+      },
+      {
+        "year": 2024,
+        "value": 1.5
+      },
+      {
+        "year": 2025,
+        "value": 1.0
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ST",
+      "date": "2026-11-11"
+    },
+    "iso3": "STP",
+    "iso2": "ST",
+    "cpi": {
+      "country": "São Tomé and Príncipe",
+      "region": "Central Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 11.0,
+      "series": [
+        {
+          "year": 2020,
+          "value": 9.8
+        },
+        {
+          "year": 2021,
+          "value": 8.1
+        },
+        {
+          "year": 2022,
+          "value": 18.0
+        },
+        {
+          "year": 2023,
+          "value": 21.3
+        },
+        {
+          "year": 2024,
+          "value": 14.4
+        },
+        {
+          "year": 2025,
+          "value": 11.0
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ST",
+        "date": "2026-11-11"
+      },
+      "iso3": "STP",
+      "iso2": "ST"
+    },
+    "fx": {
+      "country": "São Tomé and Príncipe",
+      "region": "Central Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 21.7451,
+      "series": [
+        {
+          "year": 2020,
+          "value": 21.5071
+        },
+        {
+          "year": 2021,
+          "value": 20.7104
+        },
+        {
+          "year": 2022,
+          "value": 23.2904
+        },
+        {
+          "year": 2023,
+          "value": 22.6584
+        },
+        {
+          "year": 2024,
+          "value": 22.643
+        },
+        {
+          "year": 2025,
+          "value": 21.7451
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ST",
+        "date": "2026-11-11"
+      },
+      "iso3": "STP",
+      "iso2": "ST"
+    }
+  },
+  {
+    "country": "Tanzania",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.9,
+    "series": [
+      {
+        "year": 2020,
+        "value": 2.0
+      },
+      {
+        "year": 2021,
+        "value": 4.3
+      },
+      {
+        "year": 2022,
+        "value": 4.6
+      },
+      {
+        "year": 2023,
+        "value": 5.1
+      },
+      {
+        "year": 2024,
+        "value": 5.5
+      },
+      {
+        "year": 2025,
+        "value": 5.9
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TZ",
+      "date": "2026-11-11"
+    },
+    "iso3": "TZA",
+    "iso2": "TZ",
+    "cpi": {
+      "country": "Tanzania",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.3,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3.3
+        },
+        {
+          "year": 2021,
+          "value": 3.7
+        },
+        {
+          "year": 2022,
+          "value": 4.4
+        },
+        {
+          "year": 2023,
+          "value": 3.8
+        },
+        {
+          "year": 2024,
+          "value": 3.1
+        },
+        {
+          "year": 2025,
+          "value": 3.3
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "TZA",
+      "iso2": "TZ"
+    },
+    "fx": {
+      "country": "Tanzania",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2024,
+      "value": 2597.9004,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2294.1462
+        },
+        {
+          "year": 2021,
+          "value": 2297.7642
+        },
+        {
+          "year": 2022,
+          "value": 2303.0337
+        },
+        {
+          "year": 2023,
+          "value": 2383.0426
+        },
+        {
+          "year": 2024,
+          "value": 2597.9004
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=TZ",
+        "date": "2026-11-11"
+      },
+      "iso3": "TZA",
+      "iso2": "TZ"
+    }
+  },
+  {
+    "country": "The Gambia",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 5.9,
+    "series": [
+      {
+        "year": 2020,
+        "value": 0.6
+      },
+      {
+        "year": 2021,
+        "value": 5.3
+      },
+      {
+        "year": 2022,
+        "value": 5.5
+      },
+      {
+        "year": 2023,
+        "value": 5.9
+      },
+      {
+        "year": 2024,
+        "value": 5.6
+      },
+      {
+        "year": 2025,
+        "value": 5.9
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GM",
+      "date": "2026-11-11"
+    },
+    "iso3": "GMB",
+    "iso2": "GM",
+    "cpi": {
+      "country": "The Gambia",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2024,
+      "value": 11.6,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.9
+        },
+        {
+          "year": 2021,
+          "value": 7.4
+        },
+        {
+          "year": 2022,
+          "value": 11.5
+        },
+        {
+          "year": 2023,
+          "value": 17.0
+        },
+        {
+          "year": 2024,
+          "value": 11.6
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GM",
+        "date": "2026-11-11"
+      },
+      "iso3": "GMB",
+      "iso2": "GM"
+    },
+    "fx": {
+      "country": "The Gambia",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 71.2894,
+      "series": [
+        {
+          "year": 2020,
+          "value": 51.5017
+        },
+        {
+          "year": 2021,
+          "value": 51.4844
+        },
+        {
+          "year": 2022,
+          "value": 54.9235
+        },
+        {
+          "year": 2023,
+          "value": 61.0963
+        },
+        {
+          "year": 2024,
+          "value": 67.6612
+        },
+        {
+          "year": 2025,
+          "value": 71.2894
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=GM",
+        "date": "2026-11-11"
+      },
+      "iso3": "GMB",
+      "iso2": "GM"
+    }
+  },
+  {
+    "country": "Togo",
+    "region": "West Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.3,
+    "series": [
+      {
+        "year": 2020,
+        "value": 2.2
+      },
+      {
+        "year": 2021,
+        "value": 5.1
+      },
+      {
+        "year": 2022,
+        "value": 6.3
+      },
+      {
+        "year": 2023,
+        "value": 6.2
+      },
+      {
+        "year": 2024,
+        "value": 6.5
+      },
+      {
+        "year": 2025,
+        "value": 6.3
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TG",
+      "date": "2026-11-11"
+    },
+    "iso3": "TGO",
+    "iso2": "TG",
+    "cpi": {
+      "country": "Togo",
+      "region": "West Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 0.4,
+      "series": [
+        {
+          "year": 2020,
+          "value": 1.7
+        },
+        {
+          "year": 2021,
+          "value": 4.2
+        },
+        {
+          "year": 2022,
+          "value": 8.0
+        },
+        {
+          "year": 2023,
+          "value": 5.5
+        },
+        {
+          "year": 2024,
+          "value": 2.9
+        },
+        {
+          "year": 2025,
+          "value": 0.4
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TG",
+        "date": "2026-11-11"
+      },
+      "iso3": "TGO",
+      "iso2": "TG"
+    },
+    "fx": {
+      "country": "Togo",
+      "region": "West Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 581.9285,
+      "series": [
+        {
+          "year": 2020,
+          "value": 575.586
+        },
+        {
+          "year": 2021,
+          "value": 554.5307
+        },
+        {
+          "year": 2022,
+          "value": 623.7597
+        },
+        {
+          "year": 2023,
+          "value": 606.5698
+        },
+        {
+          "year": 2024,
+          "value": 606.3453
+        },
+        {
+          "year": 2025,
+          "value": 581.9285
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=TG",
+        "date": "2026-11-11"
+      },
+      "iso3": "TGO",
+      "iso2": "TG"
+    }
+  },
+  {
+    "country": "Tunisia",
+    "region": "North Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 2.5,
+    "series": [
+      {
+        "year": 2020,
+        "value": -9.0
+      },
+      {
+        "year": 2021,
+        "value": 4.7
+      },
+      {
+        "year": 2022,
+        "value": 2.8
+      },
+      {
+        "year": 2023,
+        "value": 0.2
+      },
+      {
+        "year": 2024,
+        "value": 1.6
+      },
+      {
+        "year": 2025,
+        "value": 2.5
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TN",
+      "date": "2026-11-11"
+    },
+    "iso3": "TUN",
+    "iso2": "TN",
+    "cpi": {
+      "country": "Tunisia",
+      "region": "North Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 5.2,
+      "series": [
+        {
+          "year": 2020,
+          "value": 5.6
+        },
+        {
+          "year": 2021,
+          "value": 5.7
+        },
+        {
+          "year": 2022,
+          "value": 8.3
+        },
+        {
+          "year": 2023,
+          "value": 9.3
+        },
+        {
+          "year": 2024,
+          "value": 7.2
+        },
+        {
+          "year": 2025,
+          "value": 5.2
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TN",
+        "date": "2026-11-11"
+      },
+      "iso3": "TUN",
+      "iso2": "TN"
+    },
+    "fx": {
+      "country": "Tunisia",
+      "region": "North Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 2.9974,
+      "series": [
+        {
+          "year": 2020,
+          "value": 2.8124
+        },
+        {
+          "year": 2021,
+          "value": 2.7945
+        },
+        {
+          "year": 2022,
+          "value": 3.1036
+        },
+        {
+          "year": 2023,
+          "value": 3.1062
+        },
+        {
+          "year": 2024,
+          "value": 3.1075
+        },
+        {
+          "year": 2025,
+          "value": 2.9974
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=TN",
+        "date": "2026-11-11"
+      },
+      "iso3": "TUN",
+      "iso2": "TN"
+    }
+  },
+  {
+    "country": "Uganda",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 6.3,
+    "series": [
+      {
+        "year": 2020,
+        "value": 3.0
+      },
+      {
+        "year": 2021,
+        "value": 3.5
+      },
+      {
+        "year": 2022,
+        "value": 4.6
+      },
+      {
+        "year": 2023,
+        "value": 5.3
+      },
+      {
+        "year": 2024,
+        "value": 6.1
+      },
+      {
+        "year": 2025,
+        "value": 6.3
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UG",
+      "date": "2026-11-11"
+    },
+    "iso3": "UGA",
+    "iso2": "UG",
+    "cpi": {
+      "country": "Uganda",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 3.6,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3.3
+        },
+        {
+          "year": 2021,
+          "value": 2.2
+        },
+        {
+          "year": 2022,
+          "value": 7.2
+        },
+        {
+          "year": 2023,
+          "value": 5.4
+        },
+        {
+          "year": 2024,
+          "value": 3.3
+        },
+        {
+          "year": 2025,
+          "value": 3.6
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UG",
+        "date": "2026-11-11"
+      },
+      "iso3": "UGA",
+      "iso2": "UG"
+    },
+    "fx": {
+      "country": "Uganda",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 3602.9899,
+      "series": [
+        {
+          "year": 2020,
+          "value": 3718.2489
+        },
+        {
+          "year": 2021,
+          "value": 3587.0517
+        },
+        {
+          "year": 2022,
+          "value": 3689.8174
+        },
+        {
+          "year": 2023,
+          "value": 3726.1405
+        },
+        {
+          "year": 2024,
+          "value": 3757.2625
+        },
+        {
+          "year": 2025,
+          "value": 3602.9899
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=UG",
+        "date": "2026-11-11"
+      },
+      "iso3": "UGA",
+      "iso2": "UG"
+    }
+  },
+  {
+    "country": "Zambia",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 3.8,
+    "series": [
+      {
+        "year": 2020,
+        "value": -2.8
+      },
+      {
+        "year": 2021,
+        "value": 6.2
+      },
+      {
+        "year": 2022,
+        "value": 5.2
+      },
+      {
+        "year": 2023,
+        "value": 5.4
+      },
+      {
+        "year": 2024,
+        "value": 3.8
+      },
+      {
+        "year": 2025,
+        "value": 3.8
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZM",
+      "date": "2026-11-11"
+    },
+    "iso3": "ZMB",
+    "iso2": "ZM",
+    "cpi": {
+      "country": "Zambia",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2025,
+      "value": 13.9,
+      "series": [
+        {
+          "year": 2020,
+          "value": 15.7
+        },
+        {
+          "year": 2021,
+          "value": 22.0
+        },
+        {
+          "year": 2022,
+          "value": 11.0
+        },
+        {
+          "year": 2023,
+          "value": 10.9
+        },
+        {
+          "year": 2024,
+          "value": 15.0
+        },
+        {
+          "year": 2025,
+          "value": 13.9
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZM",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZMB",
+      "iso2": "ZM"
+    },
+    "fx": {
+      "country": "Zambia",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 25.2757,
+      "series": [
+        {
+          "year": 2020,
+          "value": 18.3441
+        },
+        {
+          "year": 2021,
+          "value": 20.0185
+        },
+        {
+          "year": 2022,
+          "value": 16.9376
+        },
+        {
+          "year": 2023,
+          "value": 20.212
+        },
+        {
+          "year": 2024,
+          "value": 26.1664
+        },
+        {
+          "year": 2025,
+          "value": 25.2757
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ZM",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZMB",
+      "iso2": "ZM"
+    }
+  },
+  {
+    "country": "Zimbabwe",
+    "region": "East Africa",
+    "indicator": "Real GDP growth",
+    "unit": "%",
+    "year": 2025,
+    "value": 8.1,
+    "series": [
+      {
+        "year": 2020,
+        "value": -7.8
+      },
+      {
+        "year": 2021,
+        "value": 8.5
+      },
+      {
+        "year": 2022,
+        "value": 6.1
+      },
+      {
+        "year": 2023,
+        "value": 5.4
+      },
+      {
+        "year": 2024,
+        "value": 1.7
+      },
+      {
+        "year": 2025,
+        "value": 8.1
+      }
+    ],
+    "source": {
+      "title": "World Bank · World Development Indicators",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ZW",
+      "date": "2026-11-11"
+    },
+    "iso3": "ZWE",
+    "iso2": "ZW",
+    "cpi": {
+      "country": "Zimbabwe",
+      "region": "East Africa",
+      "indicator": "Consumer price inflation",
+      "unit": "%",
+      "year": 2022,
+      "value": 104.7,
+      "series": [
+        {
+          "year": 2020,
+          "value": 557.2
+        },
+        {
+          "year": 2021,
+          "value": 98.5
+        },
+        {
+          "year": 2022,
+          "value": 104.7
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ZW",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZWE",
+      "iso2": "ZW"
+    },
+    "fx": {
+      "country": "Zimbabwe",
+      "region": "East Africa",
+      "indicator": "Official exchange rate",
+      "unit": "LCU per USD",
+      "year": 2025,
+      "value": 26.5962,
+      "series": [
+        {
+          "year": 2020,
+          "value": 51.329
+        },
+        {
+          "year": 2021,
+          "value": 88.5524
+        },
+        {
+          "year": 2022,
+          "value": 374.9544
+        },
+        {
+          "year": 2023,
+          "value": 3509.1722
+        },
+        {
+          "year": 2024,
+          "value": 3266.3319
+        },
+        {
+          "year": 2025,
+          "value": 26.5962
+        }
+      ],
+      "source": {
+        "title": "World Bank · World Development Indicators",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=ZW",
+        "date": "2026-11-11"
+      },
+      "iso3": "ZWE",
+      "iso2": "ZW"
+    }
+  }
+]

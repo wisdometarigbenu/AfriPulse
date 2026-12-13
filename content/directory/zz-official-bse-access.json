@@ -1,0 +1,12 @@
+[
+ {
+  "ticker": "ACCESS",
+  "name": "Access Bank Botswana Limited",
+  "exchange": "BSE",
+  "country": "Botswana",
+  "sourceUrl": "https://apis.bse.co.bw/storage/reports/12/2026/2026-12-04.pdf#page=1",
+  "sourceName": "Botswana Stock Exchange · daily market report",
+  "asOf": "2026-12-04",
+  "checked": "2026-12-09"
+ }
+]

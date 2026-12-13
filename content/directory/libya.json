@@ -1,0 +1,156 @@
+[
+ {
+  "name": "Sahara Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف الصحارى"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Wahda Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف الوحدة"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Bank of Commerce and Development",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف التجارة والتنمية"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "National Commercial Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف التجاري الوطني"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Gumhoria Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف الجمهورية"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Mediterranean Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "مصرف المتوسط"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Libyan Islamic Bank",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "المصرف الإسلامي الليبي"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "United Insurance",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "شركة المتحدة للتأمين"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Libya Insurance",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "شركة ليبيا للتأمين"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Sahara Insurance",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "شركة الصحارى للتأمين"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ },
+ {
+  "name": "Libyan Stock Market",
+  "ticker": "",
+  "exchange": "LSM",
+  "country": "Libya",
+  "sourceName": "Libyan Business Council · stock market bulletin",
+  "sourceUrl": "https://libyabc.org/stock-market",
+  "asOf": "2026-11-17",
+  "checked": "2026-12-09",
+  "aliases": [
+   "شركة سوق المال الليبي"
+  ],
+  "nameSource": "https://cbl.gov.ly/en/wp-content/uploads/sites/4/2026/10/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%A8%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-2026-%D9%85-1.pdf#page=82"
+ }
+]

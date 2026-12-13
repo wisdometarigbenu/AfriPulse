@@ -1,0 +1,108 @@
+export type Source = { title: string; url: string; date?: string | null };
+export type Path = {
+  company: string;
+  channel: string;
+  mechanism: string;
+  basis: string;
+  evidence: Source;
+};
+export type Brief = {
+  id: string;
+  title: string;
+  summary: string;
+  date: string;
+  eventDate: string;
+  published: string;
+  reviewedAt: string;
+  country: string;
+  topic: string;
+  companies: string[];
+  fact: string;
+  analysis: string;
+  uncertainty: string;
+  watch: string;
+  source: Source;
+  extraSources?: Source[];
+  drivers: string[];
+  paths: Path[];
+};
+export type Company = {
+  aliases?: string[];
+  logo?: string;
+  logoSource?: string;
+  listingOnly?: boolean;
+  listingSources?: Source[];
+  checked?: string;
+  exchangeName?: string;
+  domicile?: string;
+  id: string;
+  name: string;
+  ticker: string;
+  exchange: string;
+  currency: string;
+  country: string;
+  sector: string;
+  profile: string;
+  source: Source;
+  risks: { title: string; evidence: string; watch: string; source: Source }[];
+};
+export type Series = {
+  year: number;
+  value: number;
+  series: { year: number; value: number }[];
+  source: Source;
+  indicator: string;
+  unit: string;
+};
+export type Economy = Series & {
+  country: string;
+  region: string;
+  iso2: string;
+  iso3: string;
+  cpi?: Series;
+  fx?: Series;
+};
+export type EventRow = {
+  id: string;
+  title: string;
+  type: string;
+  country: string;
+  status: string;
+  description: string;
+  date: string;
+  endDate: string | null;
+  listingDate: string | null;
+  source: Source;
+};
+export type Holding = {
+  id: string;
+  quantity: number;
+  mark: number | null;
+  cost: number | null;
+  currency: string;
+  date: string;
+};
+export type Rating = {
+  company: string;
+  date: string;
+  label: string;
+  price: number;
+  priceDate: string;
+  currency: string;
+  valuation: string;
+  liquidity: string;
+  horizon: string;
+  thesis: string;
+  counter: string;
+  invalidation: string;
+  sources: Source[];
+};
+export type Database = {
+  briefs: Brief[];
+  companies: Company[];
+  directory: Company[];
+  economies: Economy[];
+  calendar: EventRow[];
+  ratings: Rating[];
+  edition: { reviewed: string; featured: string };
+};

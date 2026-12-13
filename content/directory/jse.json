@@ -1,0 +1,2153 @@
+[
+ {
+  "name": "4Sight Holdings Ltd",
+  "ticker": "4SI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/4sight-holdings-ltd-za-c-00035959",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Absa Group Limited",
+  "ticker": "ABG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/absa-group-limited-za-c-00032987",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Accelerate Property Fund Limited",
+  "ticker": "APF",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/accelerate-property-fund-limited-za-c-00035967",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Acsion Limited",
+  "ticker": "ACS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/acsion-limited-za-c-00035960",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Adcorp Holdings Limited",
+  "ticker": "ADR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/adcorp-holdings-limited-za-c-00035831",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Advtech Limited",
+  "ticker": "ADH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/advtech-limited-za-c-00035962",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Aeci Limited",
+  "ticker": "AFE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/aeci-limited-za-c-00033368",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "African and Overseas Enterprises Limited",
+  "ticker": "AOO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/african-and-overseas-enterprises-limited-za-c-00035966",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "African Dawn Capital Limited",
+  "ticker": "ADW",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/african-dawn-capital-limited-za-c-00035963",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "African Media Entertainment Limited",
+  "ticker": "AME",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/african-media-entertainment-limited-za-c-00035965",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "African Rainbow Minerals Limited",
+  "ticker": "ARI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/african-rainbow-minerals-limited-za-c-00034353",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Afrimat Ltd",
+  "ticker": "AFT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/afrimat-ltd-za-c-00034459",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "AfroCentric Investment Corporation Limited",
+  "ticker": "ACT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/afrocentric-investment-corporation-limited-za-c-00035961",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Alexander Forbes Group Holdings Limited",
+  "ticker": "AFH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/alexander-forbes-group-holdings-limited-za-c-00035827",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Alphamin Resources Corp",
+  "ticker": "APH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/alphamin-resources-corp-mu-c-00125874",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Altron Limited",
+  "ticker": "AEL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/altron-limited-za-c-00035832",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Anglo American plc",
+  "ticker": "AGL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/anglo-american-plc-gb-c-00000188",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "AngloGold Ashanti plc",
+  "ticker": "ANG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/anglogold-ashanti-plc-gb-c-00035221",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Anheuser-Busch InBev SA/NV",
+  "ticker": "ANH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/anheuser-busch-inbev-sa-nv-be-c-00000040",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Araxi Limited",
+  "ticker": "AXX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/araxi-limited-za-c-00035985",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "ArcelorMittal South Africa Limited",
+  "ticker": "ACL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/arcelormittal-south-africa-limited-za-c-00035873",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Argent Industrial Limited",
+  "ticker": "ART",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/argent-industrial-limited-za-c-00034607",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "ASP Isotopes Inc.",
+  "ticker": "ISO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/asp-isotopes-inc-us-c-00000290",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Aspen Pharmacare Holdings Limited",
+  "ticker": "APN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/aspen-pharmacare-holdings-limited-za-c-00032993",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Astral Foods Limited",
+  "ticker": "ARL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/astral-foods-limited-za-c-00035968",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Attacq Limited",
+  "ticker": "ATT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/attacq-limited-za-c-00035969",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Aveng Limited",
+  "ticker": "AEG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/aveng-limited-za-c-00035885",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "AVI Limited",
+  "ticker": "AVI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/avi-limited-za-c-00035970",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Bell Equipment Limited",
+  "ticker": "BEL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/bell-equipment-limited-za-c-00035972",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "BHP Group Limited",
+  "ticker": "BHG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/bhp-group-limited-au-c-00000119",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Bid Corporation (Pty) Ltd",
+  "ticker": "BID",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/bid-corporation-pty-ltd-za-c-00033418",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Blu Label Unlimited Group Limited",
+  "ticker": "BLU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/blu-label-unlimited-group-limited-za-c-00035973",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Bowler Metcalf Limited",
+  "ticker": "BCF",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/bowler-metcalf-limited-za-c-00035971",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Boxer Retail Limited",
+  "ticker": "BOX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/boxer-retail-limited-za-c-00035974",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Brait P.l.c",
+  "ticker": "BAT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/brait-p-l-c-mu-c-00185995",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Brikor",
+  "ticker": "BIK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/brikor-za-c-00021631",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Brimstone Investment Corporation Limited",
+  "ticker": "BRT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/brimstone-investment-corporation-limited-za-c-00035975",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "British American Tobacco p.l.c.",
+  "ticker": "BTI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/british-american-tobacco-p-l-c-gb-c-00035227",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Burstone Group Limited",
+  "ticker": "BTN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/burstone-group-limited-za-c-00036009",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Bytes Technology Group plc",
+  "ticker": "BYI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/bytes-technology-group-plc-gb-c-00035228",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Ca Sales Holdings Ltd",
+  "ticker": "CAA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/ca-sales-holdings-ltd-za-c-00033355",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Cafca Limited",
+  "ticker": "CAC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/cafca-limited-zw-c-00000761",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Calgro M3 Holdings Limited",
+  "ticker": "CGR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/calgro-m3-holdings-limited-za-c-00035978",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Canal+ SA",
+  "ticker": "CNP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/canal-sa-fr-c-00010879",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Capitec Bank Holdings Limited",
+  "ticker": "CPI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/capitec-bank-holdings-limited-za-c-00035983",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Cashbuild Limited",
+  "ticker": "CSB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/cashbuild-limited-za-c-00035984",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Castleview Property Fund Limited",
+  "ticker": "CVW",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/castleview-property-fund-limited-za-c-00035986",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Caxton and CTP Publishers and Printers Limited",
+  "ticker": "CAT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/caxton-and-ctp-publishers-and-printers-limited-za-c-00035977",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Channel VAS Investments Limited",
+  "ticker": "OPA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/channel-vas-investments-limited-vg-c-00000090",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Choppies Enterprises Limited",
+  "ticker": "CHP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/choppies-enterprises-limited-bw-c-00123025",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Chrometco Ltd",
+  "ticker": "CMO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/chrometco-ltd-za-c-00034690",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "City Lodge Hotels Limited",
+  "ticker": "CLH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/city-lodge-hotels-limited-za-c-00033269",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Clicks Group Limited",
+  "ticker": "CLS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/clicks-group-limited-za-c-00035980",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Collins Property Group Limited",
+  "ticker": "CPP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/collins-property-group-limited-za-c-00036063",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Combined Motor Holdings Limited",
+  "ticker": "CMH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/combined-motor-holdings-limited-za-c-00035981",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Compagnie Financière Richemont SA",
+  "ticker": "CFR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/compagnie-financiere-richemont-sa-ch-c-00000077",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Coronation Fund Managers Limited",
+  "ticker": "CML",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/coronation-fund-managers-limited-za-c-00035982",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Crookes Brothers Limited",
+  "ticker": "CKS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/crookes-brothers-limited-za-c-00035979",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Datatec Limited",
+  "ticker": "DTC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/datatec-limited-za-c-00035989",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Delta Property Fund",
+  "ticker": "DLT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/delta-property-fund-za-c-00012922",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Deneb Investments Limited",
+  "ticker": "DNB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/deneb-investments-limited-za-c-00035988",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Dipula Properties Limited",
+  "ticker": "DIB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/dipula-properties-limited-za-c-00035987",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Dis-Chem Pharmacies Limited",
+  "ticker": "DCP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/dis-chem-pharmacies-limited-za-c-00033565",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Discovery Limited",
+  "ticker": "DSY",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/discovery-limited-za-c-00034308",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "DRD Gold Ltd",
+  "ticker": "DRD",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/drd-gold-ltd-za-c-00035218",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Eastern Platinum Limited",
+  "ticker": "EPS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/eastern-platinum-limited-ca-c-00000088",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Efora Energy Limited",
+  "ticker": "EEL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/efora-energy-limited-za-c-00035990",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "eMedia Holdings Limited",
+  "ticker": "EMH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/emedia-holdings-limited-za-c-00035991",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Emira Property Fund",
+  "ticker": "EMI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/emira-property-fund-za-c-00024080",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "enX Group Limited",
+  "ticker": "ENX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/enx-group-limited-za-c-00035992",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Epe Capital Partners LTD",
+  "ticker": "EPE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/epe-capital-partners-ltd-mu-c-00143637",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Equites Property Fund Limited",
+  "ticker": "EQU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/equites-property-fund-limited-za-c-00035993",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Europa Metals Ltd",
+  "ticker": "EUZ",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/europa-metals-ltd-au-c-00000120",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Exemplar REITail Limited",
+  "ticker": "EXP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/exemplar-reitail-limited-za-c-00035994",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Exxaro Resources Limited",
+  "ticker": "EXX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/exxaro-resources-limited-za-c-00034885",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Fairvest Limited",
+  "ticker": "FTB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/fairvest-limited-za-c-00035964",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Famous Brands Limited",
+  "ticker": "FBR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/famous-brands-limited-za-c-00035995",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Finbond Group Limited",
+  "ticker": "FGL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/finbond-group-limited-za-c-00035997",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Firstrand Limited",
+  "ticker": "FSR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/firstrand-limited-za-c-00034207",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Fortress Real Estate Investments Limited",
+  "ticker": "FFB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/fortress-real-estate-investments-limited-za-c-00035996",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Frontier Transport Holdings Limited",
+  "ticker": "FTH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/frontier-transport-holdings-limited-za-c-00036005",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Gemfields Group Limited",
+  "ticker": "GML",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/gemfields-group-limited-gg-c-00000030",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Glencore plc",
+  "ticker": "GLN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/glencore-plc-je-c-00000015",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Globe Trade Centre S.A.",
+  "ticker": "GTC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/globe-trade-centre-s-a-pl-c-00000004",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Gold Fields Limited",
+  "ticker": "GFI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/gold-fields-limited-za-c-00000004",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Grand Parade Investments Limited",
+  "ticker": "GPL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/grand-parade-investments-limited-za-c-00036000",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Grindrod Limited",
+  "ticker": "GND",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/grindrod-limited-za-c-00035999",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Growthpoint Properties",
+  "ticker": "GRT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/growthpoint-properties-za-c-00012957",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Hammerson plc",
+  "ticker": "HMN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/hammerson-plc-gb-c-00035229",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Harmony Gold Mining Company Limited",
+  "ticker": "HAR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/harmony-gold-mining-company-limited-za-c-00035221",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Heriot REIT Limited",
+  "ticker": "HET",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/heriot-reit-limited-za-c-00036003",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Hosken Consolidated Investments Limited",
+  "ticker": "HCI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/hosken-consolidated-investments-limited-za-c-00036001",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Hudaco Industries Limited",
+  "ticker": "HDC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/hudaco-industries-limited-za-c-00036002",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Huge Group Limited",
+  "ticker": "HUG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/huge-group-limited-za-c-00036006",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Hulamin Limited",
+  "ticker": "HLM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/hulamin-limited-za-c-00036004",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Hyprop Investments Limited",
+  "ticker": "HYP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/hyprop-investments-limited-za-c-00036007",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Impala Platinum Holdings Ltd",
+  "ticker": "IMP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/impala-platinum-holdings-ltd-za-c-00034685",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Insimbi Industrial Holdings Limited",
+  "ticker": "ISB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/insimbi-industrial-holdings-limited-za-c-00036011",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Investec Limited",
+  "ticker": "INL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/investec-limited-za-c-00035838",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Investec plc",
+  "ticker": "INP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/investec-plc-gb-c-00035230",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Invicta Holdings Limited",
+  "ticker": "IVT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/invicta-holdings-limited-za-c-00036013",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "iOCO Limited",
+  "ticker": "IOC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/ioco-limited-za-c-00036008",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "ISA Holdings Limited",
+  "ticker": "ISA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/isa-holdings-limited-za-c-00036010",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Italtile Limited",
+  "ticker": "ITE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/italtile-limited-za-c-00036012",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "JSE Limited",
+  "ticker": "JSE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/jse-limited-za-c-00035837",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Jubilee Metals Group PLC",
+  "ticker": "JBL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/jubilee-metals-group-plc-gb-c-00035231",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "KAL Group Limited",
+  "ticker": "KAL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/kal-group-limited-za-c-00036014",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "KAP Limited",
+  "ticker": "KAP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/kap-limited-za-c-00036015",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Karooooo Limited",
+  "ticker": "KRO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/karooooo-limited-sg-c-00000006",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Kibo Energy PLC",
+  "ticker": "KBO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/kibo-energy-plc-ie-c-00000011",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Kore Potash plc",
+  "ticker": "KP2",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/kore-potash-plc-gb-c-00035232",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Kumba Iron Ore Limited",
+  "ticker": "KIO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/kumba-iron-ore-limited-za-c-00035256",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Labat Africa Limited",
+  "ticker": "LAB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/labat-africa-limited-za-c-00036017",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Lesaka Technologies, Inc.",
+  "ticker": "LSK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/lesaka-technologies-inc-us-c-00000291",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Lewis Group Limited",
+  "ticker": "LEW",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/lewis-group-limited-za-c-00036019",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Libstar Holdings Limited",
+  "ticker": "LBR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/libstar-holdings-limited-za-c-00036018",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Life Healthcare Group Holdings Limited",
+  "ticker": "LHC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/life-healthcare-group-holdings-limited-za-c-00036020",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Lighthouse Properties p.l.c.",
+  "ticker": "LTE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/lighthouse-properties-p-l-c-mt-c-00000014",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mahube Infrastructure Limited",
+  "ticker": "GAI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mahube-infrastructure-limited-za-c-00035998",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mantengu Limited",
+  "ticker": "MTU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mantengu-limited-za-c-00036024",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Marshall Monteagle PLC",
+  "ticker": "MMP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/marshall-monteagle-plc-je-c-00000018",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "MAS P.L.C.",
+  "ticker": "MSP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mas-p-l-c-mt-c-00000015",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Master Drilling Group Limited",
+  "ticker": "MDI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/master-drilling-group-limited-za-c-00036021",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "MC Mining Limited",
+  "ticker": "MCZ",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mc-mining-limited-au-c-00000093",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Merafe Resources Limited",
+  "ticker": "MRF",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/merafe-resources-limited-za-c-00035642",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Metair Investments Limited",
+  "ticker": "MTA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/metair-investments-limited-za-c-00035829",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Momentum Group Limited",
+  "ticker": "MTM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/momentum-group-limited-za-c-00033602",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mondi plc",
+  "ticker": "MNP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mondi-plc-gb-c-00035233",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Motus Holdings Limited",
+  "ticker": "MTH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/motus-holdings-limited-za-c-00036025",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mpact Limited",
+  "ticker": "MPT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mpact-limited-za-c-00036023",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mr Price Group Limited",
+  "ticker": "MRP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mr-price-group-limited-za-c-00033424",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "MTN Group Limited",
+  "ticker": "MTN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mtn-group-limited-za-c-00035833",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Mustek",
+  "ticker": "MST",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/mustek-za-c-00002294",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Nampak Limited",
+  "ticker": "NPK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nampak-limited-za-c-00036027",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Naspers Limited",
+  "ticker": "NPN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/naspers-limited-za-c-00036028",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Nedbank Group Limited",
+  "ticker": "NED",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nedbank-group-limited-za-c-00035905",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "NEPI Rockcastle N.V.",
+  "ticker": "NRP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nepi-rockcastle-n-v-nl-c-00000114",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Netcare Limited",
+  "ticker": "NTC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/netcare-limited-za-c-00035916",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Newpark REIT Limited",
+  "ticker": "NRL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/newpark-reit-limited-za-c-00036029",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Nictus Limited",
+  "ticker": "NCS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nictus-limited-za-c-00036026",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Ninety One Limited",
+  "ticker": "NY1",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/ninety-one-limited-za-c-00036031",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Ninety One plc",
+  "ticker": "N91",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/ninety-one-plc-gb-c-00035234",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Northam Platinum Holdings Limited",
+  "ticker": "NPH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/northam-platinum-holdings-limited-za-c-00035672",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Novus Holdings",
+  "ticker": "NVS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/novus-holdings-za-c-00031539",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Nu-World Holdings Limited",
+  "ticker": "NWL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nu-world-holdings-limited-za-c-00036030",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Numeral LTD",
+  "ticker": "XII",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/numeral-ltd-mu-c-00101085",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Nutun Limited",
+  "ticker": "NTU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/nutun-limited-za-c-00036062",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Oando PLC",
+  "ticker": "OAO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/oando-plc-ng-c-00201925",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Oasis Crescent Property Fund",
+  "ticker": "OAS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/oasis-crescent-property-fund-za-c-00036032",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Oceana Group Limited",
+  "ticker": "OCE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/oceana-group-limited-za-c-00035840",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Octodec Investments Limited",
+  "ticker": "OCT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/octodec-investments-limited-za-c-00036033",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Old Mutual Limited",
+  "ticker": "OMU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/old-mutual-limited-za-c-00036034",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Omnia Holdings Limited",
+  "ticker": "OMN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/omnia-holdings-limited-za-c-00034215",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Orion Minerals Ltd",
+  "ticker": "ORN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/orion-minerals-ltd-au-c-00000121",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "OUTsurance Group Limited",
+  "ticker": "OUT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/outsurance-group-limited-za-c-00036035",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Pan African Resources PLC",
+  "ticker": "PAN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/pan-african-resources-plc-za-c-00035217",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "PBT Holdings Limited",
+  "ticker": "PBT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/pbt-holdings-limited-za-c-00036036",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Pepkor Holdings Limited",
+  "ticker": "PPH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/pepkor-holdings-limited-za-c-00035886",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Pick N Pay Stores Limited",
+  "ticker": "PIK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/pick-n-pay-stores-limited-za-c-00033741",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "PPC Ltd",
+  "ticker": "PPC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/ppc-ltd-za-c-00035677",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Premier Group Limited",
+  "ticker": "PMR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/premier-group-limited-za-c-00036037",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Primeserv Group Limited",
+  "ticker": "PMV",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/primeserv-group-limited-za-c-00036038",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Prosus N.V.",
+  "ticker": "PRX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/prosus-n-v-nl-c-00000115",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "PSG Financial Services Limited",
+  "ticker": "KST",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/psg-financial-services-limited-za-c-00036016",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Purple Group Limited",
+  "ticker": "PPE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/purple-group-limited-za-c-00036039",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Putprop Limited",
+  "ticker": "PPR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/putprop-limited-za-c-00036040",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Quantum Foods Holdings Limited",
+  "ticker": "QFH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/quantum-foods-holdings-limited-za-c-00035890",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Quilter plc",
+  "ticker": "QLT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/quilter-plc-gb-c-00035235",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Rainbow Chicken Limited",
+  "ticker": "RBO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/rainbow-chicken-limited-za-c-00036041",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Randgold & Exploration Company Limited",
+  "ticker": "RNG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/randgold-and-exploration-company-limited-za-c-00036048",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Raubex Group Limited",
+  "ticker": "RBX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/raubex-group-limited-za-c-00034503",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "RCL FOODS Limited",
+  "ticker": "RCL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/rcl-foods-limited-za-c-00036042",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Redefine Properties",
+  "ticker": "RDF",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/redefine-properties-za-c-00009908",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Reinet Investments S.C.A.",
+  "ticker": "RNI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/reinet-investments-s-c-a-lu-c-00000020",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Remgro Limited",
+  "ticker": "REM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/remgro-limited-za-c-00036043",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Resilient REIT Limited",
+  "ticker": "RES",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/resilient-reit-limited-za-c-00036044",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Reunert Limited",
+  "ticker": "RLO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/reunert-limited-za-c-00036046",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Rex Trueform Group Limited",
+  "ticker": "RTO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/rex-trueform-group-limited-za-c-00036049",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "RH Bophelo Limited",
+  "ticker": "RHB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/rh-bophelo-limited-za-c-00036045",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "RMB Holdings Limited",
+  "ticker": "RMH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/rmb-holdings-limited-za-c-00036047",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "SA Corporate Real Estate Limited",
+  "ticker": "SAC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sa-corporate-real-estate-limited-za-c-00036050",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sable Exploration and Mining Limited",
+  "ticker": "SXM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sable-exploration-and-mining-limited-za-c-00036022",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sabvest Capital Limited",
+  "ticker": "SBP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sabvest-capital-limited-za-c-00035927",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Salungano Group Limited",
+  "ticker": "SLG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/salungano-group-limited-za-c-00036076",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sanlam Limited",
+  "ticker": "SLM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sanlam-limited-za-c-00035850",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Santam Limited",
+  "ticker": "SNT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/santam-limited-za-c-00035881",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Santova Limited",
+  "ticker": "SNV",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/santova-limited-za-c-00036054",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sappi Limited",
+  "ticker": "SAP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sappi-limited-za-c-00034228",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sasol Limited",
+  "ticker": "SOL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sasol-limited-za-c-00035697",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Schroder European Real Estate Investment Trust plc",
+  "ticker": "SCD",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/schroder-european-real-estate-investment-trust-plc-gb-c-00035236",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sea Harvest Group Limited",
+  "ticker": "SHG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sea-harvest-group-limited-za-c-00035889",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sebata Holdings Limited",
+  "ticker": "SEB",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sebata-holdings-limited-za-c-00036052",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sephaku Holdings Ltd",
+  "ticker": "SEP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sephaku-holdings-ltd-za-c-00035273",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Shaftesbury Capital PLC",
+  "ticker": "SHC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/shaftesbury-capital-plc-gb-c-00035237",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Shoprite Holdings Limited",
+  "ticker": "SHP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/shoprite-holdings-limited-za-c-00036053",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sibanye Stillwater Limited",
+  "ticker": "SSW",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sibanye-stillwater-limited-za-c-00034449",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sirius Real Estate Limited",
+  "ticker": "SRE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sirius-real-estate-limited-gg-c-00000031",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "South Ocean Holdings Limited",
+  "ticker": "SOH",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/south-ocean-holdings-limited-za-c-00036055",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "South32 Limited",
+  "ticker": "S32",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/south32-limited-au-c-00000092",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Southern Palladium Limited",
+  "ticker": "SDL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/southern-palladium-limited-au-c-00000122",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Spear REIT Limited",
+  "ticker": "SEA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/spear-reit-limited-za-c-00036051",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Spur Corporation Limited",
+  "ticker": "SUR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/spur-corporation-limited-za-c-00036060",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Stadio Holdings Limited",
+  "ticker": "SDO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/stadio-holdings-limited-za-c-00035907",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Standard Bank Group Limited",
+  "ticker": "SBK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/standard-bank-group-limited-za-c-00033609",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Stefanutti Stocks Holdings Ltd",
+  "ticker": "SSK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/stefanutti-stocks-holdings-ltd-za-c-00034274",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Stor-Age Property REIT Limited",
+  "ticker": "SSS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/stor-age-property-reit-limited-za-c-00036058",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sun International Limited",
+  "ticker": "SUI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sun-international-limited-za-c-00036059",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Super Group Limited",
+  "ticker": "SPG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/super-group-limited-za-c-00036056",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Supermarket Income REIT plc",
+  "ticker": "SRI",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/supermarket-income-reit-plc-gb-c-00035238",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Sygnia Limited",
+  "ticker": "SYG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/sygnia-limited-za-c-00036061",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "TeleMasters Holdings Limited",
+  "ticker": "TLM",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/telemasters-holdings-limited-za-c-00036066",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Telkom SA SOC Ltd",
+  "ticker": "TKG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/telkom-sa-soc-ltd-za-c-00035921",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Texton Property Fund Limited",
+  "ticker": "TEX",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/texton-property-fund-limited-za-c-00036064",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Tharisa plc",
+  "ticker": "THA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/tharisa-plc-cy-c-00000034",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "The Bidvest Group Limited",
+  "ticker": "BVT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/the-bidvest-group-limited-za-c-00035976",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "The Foschini Group Limited",
+  "ticker": "TFG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/the-foschini-group-limited-za-c-00036065",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "The SPAR Group Ltd",
+  "ticker": "SPP",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/the-spar-group-ltd-za-c-00036057",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Thungela Resources Limited",
+  "ticker": "TGA",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/thungela-resources-limited-za-c-00035673",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Tiger Brands Limited",
+  "ticker": "TBS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/tiger-brands-limited-za-c-00035826",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Transpaco Limited",
+  "ticker": "TPC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/transpaco-limited-za-c-00036068",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Trellidor Holdings Limited",
+  "ticker": "TRL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/trellidor-holdings-limited-za-c-00036069",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Trematon Capital Investments Limited",
+  "ticker": "TMT",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/trematon-capital-investments-limited-za-c-00036067",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Trustco Group Holdings Ltd",
+  "ticker": "TTO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/trustco-group-holdings-ltd-na-c-00145052",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Truworths International Ltd",
+  "ticker": "TRU",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/truworths-international-ltd-za-c-00035872",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Tsogo Sun Limited",
+  "ticker": "TSG",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/tsogo-sun-limited-za-c-00036070",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Universal Partners Limited",
+  "ticker": "UPL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/universal-partners-limited-mu-c-00149673",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Visual International Holdings Limited",
+  "ticker": "VIS",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/visual-international-holdings-limited-za-c-00036071",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Vodacom Group Limited",
+  "ticker": "VOD",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/vodacom-group-limited-za-c-00036072",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Vukile Property Fund Limited",
+  "ticker": "VKE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/vukile-property-fund-limited-za-c-00035938",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Vunani Limited",
+  "ticker": "VUN",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/vunani-limited-za-c-00036073",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "We Buy Cars Holdings Limited",
+  "ticker": "WBC",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/we-buy-cars-holdings-limited-za-c-00036074",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Weaver Fintech LTD",
+  "ticker": "WVR",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/weaver-fintech-ltd-mu-c-00184845",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Wesizwe Platinum Ltd",
+  "ticker": "WEZ",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/wesizwe-platinum-ltd-za-c-00035345",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Wilson Bayly Holmes-Ovcon Limited",
+  "ticker": "WBO",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/wilson-bayly-holmes-ovcon-limited-za-c-00036075",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Woolworths Holdings Limited",
+  "ticker": "WHL",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/woolworths-holdings-limited-za-c-00035839",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "YeboYethu (RF) Limited",
+  "ticker": "YYLBEE",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/yeboyethu-rf-limited-za-c-00036078",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "York Timber Holdings Limited",
+  "ticker": "YRK",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/york-timber-holdings-limited-za-c-00036077",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zeda Limited",
+  "ticker": "ZZD",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/zeda-limited-za-c-00036080",
+  "checked": "2026-12-09"
+ },
+ {
+  "name": "Zeder Investments Limited",
+  "ticker": "ZED",
+  "exchange": "JSE",
+  "country": "South Africa",
+  "sourceName": "Kampuni · JSE company directory",
+  "sourceUrl": "https://www.kampuni.io/en/company-profile/zeder-investments-limited-za-c-00036079",
+  "checked": "2026-12-09"
+ }
+]

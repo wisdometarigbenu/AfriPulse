@@ -1,0 +1,29 @@
+{
+  "name": "afripulse",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node scripts/build-content.mjs && vite --host 0.0.0.0",
+    "check": "node scripts/build-content.mjs && tsc --noEmit && node --test tests/*.test.mjs",
+    "test": "npm run check",
+    "build": "npm run check && vite build",
+    "start": "node scripts/serve.mjs",
+    "agents": "node scripts/agents.mjs",
+    "refresh:macro": "node scripts/refresh.mjs",
+    "draft": "node scripts/draft.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "your-event",
+  "draft": true,
+  "title": "",
+  "summary": "",
+  "date": "",
+  "eventDate": "",
+  "published": "",
+  "reviewedAt": "",
+  "country": "",
+  "topic": "",
+  "drivers": [],
+  "companies": [],
+  "paths": [],
+  "fact": "",
+  "analysis": "",
+  "uncertainty": "",
+  "watch": "",
+  "source": {
+    "title": "",
+    "url": "",
+    "date": null
+  },
+  "extraSources": []
+}

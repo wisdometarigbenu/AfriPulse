@@ -1,0 +1,46 @@
+{
+  "id": "south-africa-jobs-grocery-demand",
+  "title": "More South Africans had jobs, and unemployment still rose",
+  "summary": "The third-quarter labour survey gives Shoprite investors a reason to look at household demand and till activity together.",
+  "date": "2026-11-10",
+  "eventDate": "2026-11-10",
+  "country": "South Africa",
+  "topic": "Labour and consumers",
+  "companies": [
+    "shoprite"
+  ],
+  "fact": "Statistics South Africa counted 101,000 more employed people in Q3 2026 than in Q2. The labour force grew faster, and the unemployment rate edged up from 33.6% to 33.7%. Shoprite had attributed 84.5% of group sales to its South African supermarket segment in the financial year to June 2026.",
+  "analysis": "A larger employed population could support household grocery spending, while persistent unemployment can sustain demand for lower-priced baskets. Shoprite’s different store brands give readers a way to compare these possibilities.",
+  "uncertainty": "A national survey does not measure spending by Shoprite customers. Its 0.1 percentage-point change cannot establish a shift in the retailer’s sales or margins, and Shoprite’s cited sales mix predates this survey.",
+  "watch": "Compare like-for-like sales, basket size, promotions and growth by supermarket brand against the next household and labour data.",
+  "source": {
+    "title": "Statistics South Africa • Quarterly Labour Force Survey, Q3 2026",
+    "url": "https://www.statssa.gov.za/publications/P0211/Media%20Release%20QLFS%20Q3%202026.pdf#page=1",
+    "date": "2026-11-10"
+  },
+  "extraSources": [
+    {
+      "title": "Shoprite Holdings • FY2026 exchange announcement, South African supermarket sales mix",
+      "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+      "date": "2026-09-01"
+    }
+  ],
+  "published": "2026-12-07",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "demand"
+  ],
+  "paths": [
+    {
+      "company": "shoprite",
+      "channel": "Household budgets and retail demand",
+      "mechanism": "A larger employed population could support household grocery spending, while persistent unemployment can sustain demand for lower-priced baskets. Shoprite’s different store brands give readers a way to compare these possibilities.",
+      "basis": "Plausible demand exposure",
+      "evidence": {
+        "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+        "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+        "date": "2026-09-01"
+      }
+    }
+  ]
+}

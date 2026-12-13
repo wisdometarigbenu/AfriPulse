@@ -1,0 +1,26 @@
+{
+  "id": "ghana-mpc-nov-2026",
+  "title": "Ghana resets its policy rate and narrows its rate corridor",
+  "summary": "The Bank of Ghana moved its benchmark from 14% to 11% and changed how it manages short-term liquidity.",
+  "date": "2026-11-18",
+  "country": "Ghana",
+  "topic": "Monetary policy",
+  "companies": [],
+  "fact": "The committee announced an 11% policy rate, a corridor of one percentage point on either side, and a seven-day open-market instrument replacing the 14-day instrument. It said market rates had already been below its policy rate.",
+  "analysis": "The change makes the gap between the announced rate and prevailing money-market rates important when assessing bank funding costs. Treating the full three-point change as an immediate reduction in a borrower’s interest expense would overstate what this decision establishes.",
+  "uncertainty": "Banks and borrowers have different repricing schedules. The release gives no company-specific change in funding costs.",
+  "watch": "Compare subsequent short-term market rates and banks’ reported funding costs with their levels before the change.",
+  "source": {
+    "title": "Bank of Ghana · 133rd MPC press release, p. 3",
+    "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/MPC-Press-Release-November-2026.pdf",
+    "date": "2026-11-18"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-11-18",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "rates",
+    "inflation"
+  ],
+  "paths": []
+}

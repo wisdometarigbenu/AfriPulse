@@ -1,0 +1,39 @@
+{
+  "id": "mtn-ghana-2026-review",
+  "title": "MTN Ghana weighs network spending against cash generation",
+  "summary": "The nine-month report gives readers two measures to follow as the group invests in network capacity.",
+  "date": "2026-10-28",
+  "country": "Ghana",
+  "topic": "Capital spending",
+  "companies": [
+    "mtn-ghana"
+  ],
+  "fact": "In the nine months to September 2026, MTN Ghana reported GHS14.6bn of operating cash generation and GHS2.6bn of capital expenditure excluding leases. Operating cash generation had been GHS10.8bn a year earlier.",
+  "analysis": "Growing operating cash gives the business more scope to fund investment internally. Capital expenditure and cash generated from operations measure different parts of that decision.",
+  "uncertainty": "The headline figures alone do not establish how much cash is available to shareholders after leases, tax and financing.",
+  "watch": "Check lease-inclusive capital expenditure and the full cash flow statement at the next release.",
+  "source": {
+    "title": "MTN Ghana nine-month performance report, pp. 4–6, board approval 28 Oct",
+    "url": "https://mtn.com.gh/wp-content/uploads/2026/10/Scancom-PLC-MTN-Ghana-9M-2026-Results.pdf#page=4",
+    "date": "2026-10-28"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-10-28",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "operations"
+  ],
+  "paths": [
+    {
+      "company": "mtn-ghana",
+      "channel": "Network investment and cash generation",
+      "mechanism": "Growing operating cash gives the business more scope to fund investment internally. Capital expenditure and cash generated from operations measure different parts of that decision.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "MTN Ghana nine-month performance report, pp. 4–6, board approval 28 Oct",
+        "url": "https://mtn.com.gh/wp-content/uploads/2026/10/Scancom-PLC-MTN-Ghana-9M-2026-Results.pdf#page=4",
+        "date": "2026-10-28"
+      }
+    }
+  ]
+}

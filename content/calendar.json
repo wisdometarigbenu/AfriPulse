@@ -1,0 +1,178 @@
+[
+  {
+    "id": "chai-energy-preference-ipo",
+    "type": "IPO",
+    "country": "Ghana",
+    "title": "Chai Energy preference share offer",
+    "status": "Open",
+    "description": "The offer covers redeemable cumulative preference shares. The timetable gives a 4 p.m. GMT subscription deadline on 14 December and an indicative January trading date on the Ghana Stock Exchange.",
+    "date": "2026-12-02",
+    "endDate": "2026-12-14",
+    "listingDate": "2027-01-14",
+    "source": {
+      "title": "Chai Energy · IPO prospectus, p. 18",
+      "url": "https://img1.wsimg.com/blobby/go/bae6a051-241d-4fe7-a69c-75c283fc31c7/downloads/def97806-8097-43a6-b2c9-4f9cae2d6e2d/Chai_Energy_IPO_Prospectus.pdf?ver=1796214487137#page=18",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "id": "fidelity-bank-ghana-ipo",
+    "type": "IPO",
+    "country": "Ghana",
+    "title": "Fidelity Bank Ghana share offer",
+    "status": "Open",
+    "description": "The issuer is offering ordinary shares. Its prospectus schedules the subscription close for 4 p.m. GMT on 9 December and a separate listing later in December, subject to timetable changes.",
+    "date": "2026-11-30",
+    "endDate": "2026-12-09",
+    "listingDate": "2026-12-18",
+    "source": {
+      "title": "Fidelity Bank Ghana · IPO prospectus, p. 16",
+      "url": "https://fidelitybank.com.gh/wp-content/uploads/2026/11/Fidelity-Bank-Ghana-IPO-Prospectus-1.pdf#page=16",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "id": "laprophan-casablanca-ipo",
+    "type": "IPO",
+    "country": "Morocco",
+    "title": "Laprophan joins the Casablanca exchange",
+    "status": "Listed",
+    "description": "The pharmaceutical group entered the Casablanca market through an issue of new shares and a sale of existing shares. Its first quotation followed the close of subscriptions by eight days.",
+    "date": "2026-11-09",
+    "endDate": "2026-11-17",
+    "listingDate": "2026-11-25",
+    "source": {
+      "title": "Casablanca Stock Exchange · Laprophan listing press kit, pp. 3–5",
+      "url": "https://www.casablanca-bourse.com/sites/default/files/communiques-officiels/2026/11/dp_ipo_laprophan.pdf#page=5",
+      "date": "2026-11-25"
+    }
+  },
+  {
+    "id": "kenya-pipeline-nse-ipo",
+    "type": "IPO",
+    "country": "Kenya",
+    "title": "Kenya Pipeline Company share offer",
+    "status": "Listed",
+    "description": "Kenya's Treasury sold part of its holding in the pipeline operator. The company's annual report records the actual admission to trading on 10 March, after the February subscription close.",
+    "date": "2026-01-19",
+    "endDate": "2026-02-19",
+    "listingDate": "2026-03-10",
+    "source": {
+      "title": "Kenya Pipeline Company · 2026 integrated report, chairman's statement, p. 25",
+      "url": "https://kpc.co.ke/wp-content/uploads/2026/11/kpc-fy26integratedannualreport.pdf#page=25",
+      "date": "2026-10-13"
+    }
+  },
+  {
+    "id": "nigeria-national-election-2027",
+    "type": "Election",
+    "country": "Nigeria",
+    "title": "Presidential and National Assembly elections",
+    "status": "Scheduled",
+    "description": "INEC's current calendar places the nationwide presidential and legislative polls on 16 January. The separate state-level polls follow in February.",
+    "date": "2027-01-16",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "INEC · official election calendar",
+      "url": "https://inecnigeria.org/elections/calendar/",
+      "date": null
+    }
+  },
+  {
+    "id": "nigeria-state-election-2027",
+    "type": "Election",
+    "country": "Nigeria",
+    "title": "Governorship and state assembly elections",
+    "status": "Scheduled",
+    "description": "INEC lists state assembly and participating governorship contests on the second date of its 2027 general election timetable.",
+    "date": "2027-02-06",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "INEC · official election calendar",
+      "url": "https://inecnigeria.org/elections/calendar/",
+      "date": null
+    }
+  },
+  {
+    "id": "kenya-general-election-2027",
+    "type": "Election",
+    "country": "Kenya",
+    "title": "Kenya general election",
+    "status": "Scheduled",
+    "description": "Kenya's electoral commission published a formal notice scheduling the general election for 10 August. The notice identifies the relevant Kenya Gazette entries.",
+    "date": "2027-08-10",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "IEBC · notice of general election",
+      "url": "https://www.iebc.or.ke/uploads/resources/Q0FxIpuK3x.pdf",
+      "date": null
+    }
+  },
+  {
+    "id": "south-africa-municipal-2026",
+    "type": "Election",
+    "country": "South Africa",
+    "title": "Local government elections",
+    "status": "Concluded",
+    "description": "South Africa held municipal elections on 4 November. The national announcement of the results followed on 8 November.",
+    "date": "2026-11-04",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "South African Government · announcement of local government election results",
+      "url": "https://www.gov.za/news/speeches/president-cyril-ramaphosa-announcement-2026-local-government-election-results-08-nov",
+      "date": "2026-11-08"
+    }
+  },
+  {
+    "id": "ghana-mpc-november-2026",
+    "type": "Monetary policy",
+    "country": "Ghana",
+    "title": "Bank of Ghana Monetary Policy Committee",
+    "status": "Concluded",
+    "description": "The committee reduced the policy rate to 11% and adopted a one-percentage-point corridor with a seven-day open-market instrument.",
+    "date": "2026-11-18",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "Bank of Ghana · 133rd MPC press release",
+      "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/MPC-Press-Release-November-2026.pdf",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "south-africa-mpc-november-2026",
+    "type": "Monetary policy",
+    "country": "South Africa",
+    "title": "South African Reserve Bank MPC decision",
+    "status": "Concluded",
+    "description": "Four committee members voted to hold the policy rate at 7.25%, while three supported a quarter-point increase.",
+    "date": "2026-11-19",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "South African Reserve Bank · November MPC statement",
+      "url": "https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "safaricom-hy27-results-2026",
+    "type": "Earnings",
+    "country": "Kenya",
+    "title": "Safaricom half-year results",
+    "status": "Published",
+    "description": "Safaricom reported its HY27 financials, including the Ethiopian subsidiary loss and exchange-rate effects.",
+    "date": "2026-11-05",
+    "endDate": null,
+    "listingDate": null,
+    "source": {
+      "title": "Safaricom HY27 results booklet",
+      "url": "https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf#page=36",
+      "date": "2026-11-05"
+    }
+  }
+]

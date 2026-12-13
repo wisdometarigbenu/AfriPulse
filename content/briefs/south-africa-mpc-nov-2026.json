@@ -1,0 +1,26 @@
+{
+  "id": "south-africa-mpc-nov-2026",
+  "title": "South Africa holds rates as fuel costs weigh on inflation",
+  "summary": "A split vote kept the policy rate at 7.25%. Transport accounted for 2.1 percentage points of October’s 5.2% inflation reading.",
+  "date": "2026-11-19",
+  "country": "South Africa",
+  "topic": "Monetary policy",
+  "companies": [],
+  "fact": "Four committee members voted to keep the rate at 7.25% and three favoured a quarter-point rise. The Reserve Bank attributed a substantial share of October’s inflation to transport.",
+  "analysis": "For firms that move goods by road, a higher fuel bill can press on operating margins until freight contracts or selling prices reset.",
+  "uncertainty": "The inflation release does not establish any one firm’s fuel consumption, hedge position or ability to pass higher costs on to customers.",
+  "watch": "Compare subsequent fuel costs with transport-intensive firms’ disclosed freight expenses and pricing updates.",
+  "source": {
+    "title": "South African Reserve Bank · November MPC statement, pp. 2–4",
+    "url": "https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf",
+    "date": "2026-11-19"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-11-19",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "rates",
+    "inflation"
+  ],
+  "paths": []
+}

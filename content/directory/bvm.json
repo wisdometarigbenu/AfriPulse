@@ -1,0 +1,126 @@
+[
+ {
+  "ticker": "CDM",
+  "name": "Cervejas de Moçambique, S.A.",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "CMH",
+  "name": "Companhia Moçambicana de Hidrocarbonetos, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "EMOSE",
+  "name": "Empresa Moçambicana de Seguros, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ZERO",
+  "name": "ZERO INVESTIMENTOS, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TOUCH",
+  "name": "Touch Publicidade, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ARCO",
+  "name": "Arco Investimentos,S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "HCB",
+  "name": "Hidroeléctrica de Cahora Bassa, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "ARKO SEGUROS",
+  "name": "ARKO Companhia de Seguros, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "REVIMO",
+  "name": "Rede Viária de Moçambique, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TROP",
+  "name": "TROPIGALIA, S.A",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "TRASSUS",
+  "name": "Trassus, SA",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09"
+ },
+ {
+  "ticker": "MECTS",
+  "name": "Mozambique Electronic Cargo Tracking Services",
+  "exchange": "BVM",
+  "country": "Mozambique",
+  "sourceUrl": "https://www.bvm.co.mz/documentos/jornal/bvm-01-12-2026.pdf#page=2",
+  "sourceName": "Bolsa de Valores de Moçambique · equity bulletin",
+  "asOf": "2026-12-01",
+  "checked": "2026-12-09",
+  "aliases": [
+   "MECTS"
+  ],
+  "nameSource": "https://mpd.gov.mz/wp-content/uploads/2026/10/BdPESOE_III_Trimestre_2026.pdf#page=7"
+ }
+]

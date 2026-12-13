@@ -1,0 +1,63 @@
+{
+  "id": "energy-costs-across-africa",
+  "title": "How an energy shock reaches African companies",
+  "summary": "A global energy outlook raises different questions for Nigerian cement producers and South African retailers.",
+  "date": "2026-10-28",
+  "published": "2026-12-07",
+  "country": "Global",
+  "topic": "Energy",
+  "companies": [
+    "dangote-cement",
+    "shoprite"
+  ],
+  "fact": "The World Bank’s October outlook projected a 32% increase in global energy prices for 2026.",
+  "analysis": "For Dangote Cement, energy is a production input. For Shoprite, higher household fuel spending could squeeze grocery budgets. The two businesses face different transmission channels.",
+  "uncertainty": "Local contracts, fuel mix, currency changes and pricing decisions limit the link between global benchmarks and individual company margins.",
+  "watch": "Compare Dangote’s fuel and power costs with cement volumes. Check Shoprite’s sales and price disclosures for evidence of a change in consumer demand.",
+  "source": {
+    "title": "World Bank · Commodity Markets Outlook, October 2026",
+    "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099741210282619392",
+    "date": "2026-10-28"
+  },
+  "extraSources": [
+    {
+      "title": "Dangote Cement nine-month results statement, p. 1",
+      "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+      "date": "2026-10-27"
+    },
+    {
+      "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+      "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+      "date": "2026-09-01"
+    }
+  ],
+  "eventDate": "2026-10-28",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "energy"
+  ],
+  "paths": [
+    {
+      "company": "dangote-cement",
+      "channel": "Fuel, power and export logistics",
+      "mechanism": "Fuel and power are disclosed costs. Local contracts determine the expense actually incurred.",
+      "basis": "Documented cost exposure",
+      "evidence": {
+        "title": "Dangote Cement nine-month results statement, p. 1",
+        "url": "https://api-investors.dangote.com/api/media/documents/DCP/q3_update/05104ed2-d11d-4c8e-ad33-0754e2f5c904-dangote-cement-9m-2026-results-statement.pdf#page=1",
+        "date": "2026-10-27"
+      }
+    },
+    {
+      "company": "shoprite",
+      "channel": "Household budgets and retail demand",
+      "mechanism": "High domestic retail exposure makes household budgets relevant. A change in sales caused by fuel prices has not been established.",
+      "basis": "Plausible indirect exposure",
+      "evidence": {
+        "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+        "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+        "date": "2026-09-01"
+      }
+    }
+  ]
+}

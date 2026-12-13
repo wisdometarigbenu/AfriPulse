@@ -1,0 +1,47 @@
+{
+  "id": "nigeria-telecom-tariff-review",
+  "title": "A tariff ceiling changes the pricing choices facing MTN Nigeria",
+  "summary": "A Nigerian regulatory decision gave mobile operators room to request higher tariffs. MTN Nigeria disclosed the change to its exchange.",
+  "date": "2025-01-21",
+  "eventDate": "2025-01-20",
+  "country": "Nigeria",
+  "topic": "Telecom regulation",
+  "companies": [
+    "mtn-nigeria"
+  ],
+  "fact": "On 20 January 2025, the NCC said it would review network operators’ tariff requests individually, with adjustments capped at 50% of existing tariffs. MTN Nigeria notified the exchange the next day.",
+  "analysis": "Approved price increases can raise revenue per unit of voice or data. Subscribers can also reduce usage or change bundles, which changes the revenue the operator actually earns.",
+  "uncertainty": "The ceiling does not establish the increase for any particular bundle, subsequent usage, or the resulting profit margin.",
+  "watch": "Track realised revenue per unit and customer usage alongside operating costs in subsequent filings.",
+  "source": {
+    "title": "Nigerian Communications Commission • tariff decision",
+    "url": "https://old.ncc.gov.ng/media-centre/news-headlines/1479-press-statement-ncc-approves-request-for-tariff-adjustments-by-operators",
+    "date": "2025-01-20"
+  },
+  "published": "2026-12-07",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "tariff",
+    "directive"
+  ],
+  "paths": [
+    {
+      "company": "mtn-nigeria",
+      "channel": "Regulated prices and customer usage",
+      "mechanism": "Approved price increases can raise revenue per unit of voice or data. Subscribers can also reduce usage or change bundles, which changes the revenue the operator actually earns.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "MTN Nigeria • notice to Nigerian Exchange",
+        "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/NOTIFICATION_NCC_APPROVES_TARIFF_ADJUSTMENT_.pdf#page=1",
+        "date": "2025-01-21"
+      }
+    }
+  ],
+  "extraSources": [
+    {
+      "title": "MTN Nigeria • notice to Nigerian Exchange",
+      "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/NOTIFICATION_NCC_APPROVES_TARIFF_ADJUSTMENT_.pdf#page=1",
+      "date": "2025-01-21"
+    }
+  ]
+}

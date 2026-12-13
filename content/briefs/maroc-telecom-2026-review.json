@@ -1,0 +1,40 @@
+{
+  "id": "maroc-telecom-2026-review",
+  "title": "An exceptional item changes Maroc Telecom’s earnings comparison",
+  "summary": "A prior-year agreement changes the interpretation of a headline decline in earnings.",
+  "date": "2026-10-23",
+  "country": "Morocco",
+  "topic": "Earnings",
+  "companies": [
+    "maroc-telecom"
+  ],
+  "fact": "For the nine months to September 2026, group-share net income fell 30.1% year on year. Maroc Telecom reported 4.3% growth when exceptional revenue from a 2025 agreement with Wana Corporate was excluded.",
+  "analysis": "The prior-year benefit makes the headline comparison a weak measure of recurring profitability. Both the reported and company-adjusted figures belong in the research case.",
+  "uncertainty": "The adjusted measure removes a specific item. It does not establish a sustainable rate of profit growth.",
+  "watch": "Check whether the next accounts reconcile reported earnings with any further exceptional items.",
+  "source": {
+    "title": "Maroc Telecom consolidated results at 30 September 2026, p. 2",
+    "url": "https://www.iam.ma/documents/66341/0/Maroc%2BTelecom_PR-Q3%2B2026%2Bresults%2B%281%29.pdf/39d013d2-27c3-9d25-ea5e-5462f395d3d1?t=1792736440053#page=2",
+    "date": "2026-10-23"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-10-23",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "earnings",
+    "fx"
+  ],
+  "paths": [
+    {
+      "company": "maroc-telecom",
+      "channel": "Recurring and exceptional earnings",
+      "mechanism": "The prior-year benefit makes the headline comparison a weak measure of recurring profitability. Both the reported and company-adjusted figures belong in the research case.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Maroc Telecom consolidated results at 30 September 2026, p. 2",
+        "url": "https://www.iam.ma/documents/66341/0/Maroc%2BTelecom_PR-Q3%2B2026%2Bresults%2B%281%29.pdf/39d013d2-27c3-9d25-ea5e-5462f395d3d1?t=1792736440053#page=2",
+        "date": "2026-10-23"
+      }
+    }
+  ]
+}

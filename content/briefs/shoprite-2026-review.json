@@ -1,0 +1,40 @@
+{
+  "id": "shoprite-2026-review",
+  "title": "Shoprite’s grocery prices rise more slowly than food inflation",
+  "summary": "South African supermarkets drove most group sales despite muted increases in selling prices.",
+  "date": "2026-09-01",
+  "country": "South Africa",
+  "topic": "Consumer prices",
+  "companies": [
+    "shoprite"
+  ],
+  "fact": "For the 52 weeks to 28 June 2026, internal selling-price inflation averaged 0.8% at Supermarkets RSA. Shoprite compared that with official South African food and non-alcoholic beverage inflation of 3.9%. The segment generated 84.5% of group sales.",
+  "analysis": "A large South African sales base makes local pricing and shopper behaviour important to group earnings. Internal price changes and the national food basket measure different things.",
+  "uncertainty": "The gap between those inflation measures does not quantify margin pressure or unit growth.",
+  "watch": "Read gross margin and like-for-like sales alongside the retailer’s own price measure.",
+  "source": {
+    "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+    "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+    "date": "2026-09-01"
+  },
+  "published": "2026-12-07",
+  "eventDate": "2026-09-01",
+  "reviewedAt": "2026-12-07T20:26:03Z",
+  "drivers": [
+    "inflation",
+    "demand"
+  ],
+  "paths": [
+    {
+      "company": "shoprite",
+      "channel": "Household budgets and retail demand",
+      "mechanism": "A large South African sales base makes local pricing and shopper behaviour important to group earnings. Internal price changes and the national food basket measure different things.",
+      "basis": "Documented company exposure",
+      "evidence": {
+        "title": "Shoprite Holdings full-year results, issuer’s JSE SENS announcement via ShareData",
+        "url": "https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=558808",
+        "date": "2026-09-01"
+      }
+    }
+  ]
+}
